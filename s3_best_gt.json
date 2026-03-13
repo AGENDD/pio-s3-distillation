@@ -1,0 +1,5012 @@
+[
+  {
+    "idx": 0,
+    "image_path": "agibot/0_mark_0.19_0.72.jpg",
+    "lang": "Pick up the kettle and pour water into the cup.",
+    "best_model": "claude-sonnet-4",
+    "best_score": 3.75,
+    "best_trajectory": [
+      {
+        "x": 0.3,
+        "y": 0.55
+      },
+      {
+        "x": 0.25,
+        "y": 0.55
+      },
+      {
+        "x": 0.25,
+        "y": 0.45
+      },
+      {
+        "x": 0.45,
+        "y": 0.45
+      },
+      {
+        "x": 0.65,
+        "y": 0.45
+      },
+      {
+        "x": 0.7,
+        "y": 0.5
+      },
+      {
+        "x": 0.65,
+        "y": 0.55
+      },
+      {
+        "x": 0.5,
+        "y": 0.6
+      }
+    ],
+    "all_scores": {
+      "gemini-3-pro-preview": 2.667,
+      "gpt-5": 2.667,
+      "gpt-5-mini": 2.4,
+      "o3": 2.6,
+      "claude-sonnet-4": 3.75,
+      "claude-opus-4-1": 3.4,
+      "qwen3-max": 3.4
+    },
+    "reselected": true,
+    "enhanced_retry": true
+  },
+  {
+    "idx": 1,
+    "image_path": "agibot/0_mark_0.19_0.72.jpg",
+    "lang": "Pick up the kettle and put it to the right of the cup",
+    "best_model": "gpt-5",
+    "best_score": 4.0,
+    "best_trajectory": [
+      {
+        "x": 0.19,
+        "y": 0.72
+      },
+      {
+        "x": 0.26,
+        "y": 0.67
+      },
+      {
+        "x": 0.31,
+        "y": 0.61
+      },
+      {
+        "x": 0.36,
+        "y": 0.55
+      },
+      {
+        "x": 0.36,
+        "y": 0.46
+      },
+      {
+        "x": 0.7,
+        "y": 0.46
+      },
+      {
+        "x": 0.7,
+        "y": 0.6
+      },
+      {
+        "x": 0.72,
+        "y": 0.6
+      },
+      {
+        "x": 0.74,
+        "y": 0.5
+      }
+    ],
+    "all_scores": {
+      "claude-sonnet-4": 3.0,
+      "gemini-3-pro-preview": 3.0,
+      "gpt-5": 4.0,
+      "gpt-5-mini": 3.0,
+      "o3": 3.8,
+      "qwen3-max": 3.8,
+      "claude-opus-4-1": 4.0
+    }
+  },
+  {
+    "idx": 2,
+    "image_path": "agibot/0_mark_0.19_0.72.jpg",
+    "lang": "Pick up the cup",
+    "best_model": "claude-sonnet-4",
+    "best_score": 3.167,
+    "best_trajectory": [
+      {
+        "x": 0.19,
+        "y": 0.72
+      },
+      {
+        "x": 0.35,
+        "y": 0.65
+      },
+      {
+        "x": 0.5,
+        "y": 0.58
+      },
+      {
+        "x": 0.6,
+        "y": 0.52
+      }
+    ],
+    "all_scores": {
+      "claude-opus-4-1": 2.333,
+      "claude-sonnet-4": 3.167,
+      "gemini-3-pro-preview": 2.429,
+      "gpt-5": 2.667,
+      "gpt-5-mini": 2.4,
+      "o3": 3.0,
+      "qwen3-max": 2.833
+    },
+    "reselected": true
+  },
+  {
+    "idx": 3,
+    "image_path": "agibot/1_mark_0.2_0.52.jpg",
+    "lang": "Pick up the corn on the left and place it into the shopping cart.",
+    "best_model": "gemini-3-pro-preview",
+    "best_score": 4.5,
+    "best_trajectory": [
+      {
+        "x": 0.2,
+        "y": 0.52
+      },
+      {
+        "x": 0.32,
+        "y": 0.56
+      },
+      {
+        "x": 0.43,
+        "y": 0.6
+      },
+      {
+        "x": 0.43,
+        "y": 0.48
+      },
+      {
+        "x": 0.55,
+        "y": 0.7
+      },
+      {
+        "x": 0.65,
+        "y": 0.85
+      }
+    ],
+    "all_scores": {
+      "claude-opus-4-1": 3.0,
+      "claude-sonnet-4": 2.25,
+      "gemini-3-pro-preview": 4.5,
+      "gpt-5-mini": 1.333,
+      "o3": 4.0,
+      "qwen3-max": 3.0,
+      "gpt-5": 3.333
+    }
+  },
+  {
+    "idx": 4,
+    "image_path": "agibot/1_mark_0.2_0.52.jpg",
+    "lang": "Pick up the corn on the right and place it into the shopping cart.",
+    "best_model": "claude-sonnet-4",
+    "best_score": 3.2,
+    "best_trajectory": [
+      {
+        "x": 0.2,
+        "y": 0.52
+      },
+      {
+        "x": 0.45,
+        "y": 0.5
+      },
+      {
+        "x": 0.65,
+        "y": 0.48
+      },
+      {
+        "x": 0.75,
+        "y": 0.45
+      },
+      {
+        "x": 0.75,
+        "y": 0.45
+      },
+      {
+        "x": 0.8,
+        "y": 0.6
+      },
+      {
+        "x": 0.85,
+        "y": 0.75
+      },
+      {
+        "x": 0.85,
+        "y": 0.85
+      }
+    ],
+    "all_scores": {
+      "gemini-3-pro-preview": 2.0,
+      "gpt-5": 2.2,
+      "gpt-5-mini": 1.8,
+      "o3": 2.833,
+      "claude-sonnet-4": 3.2,
+      "claude-opus-4-1": 2.2,
+      "qwen3-max": 3.2
+    },
+    "reselected": true,
+    "enhanced_retry": true
+  },
+  {
+    "idx": 5,
+    "image_path": "agibot/1_mark_0.2_0.52.jpg",
+    "lang": "Move the trolley to the right.",
+    "best_model": "claude-sonnet-4",
+    "best_score": 4.0,
+    "best_trajectory": [
+      {
+        "x": 0.2,
+        "y": 0.52
+      },
+      {
+        "x": 0.25,
+        "y": 0.65
+      },
+      {
+        "x": 0.35,
+        "y": 0.75
+      },
+      {
+        "x": 0.55,
+        "y": 0.75
+      },
+      {
+        "x": 0.75,
+        "y": 0.75
+      }
+    ],
+    "all_scores": {
+      "claude-opus-4-1": 2.25,
+      "claude-sonnet-4": 4.0,
+      "gemini-3-pro-preview": 3.75,
+      "gpt-5-mini": 2.667,
+      "o3": 3.0,
+      "qwen3-max": 1.667,
+      "gpt-5": 3.0
+    }
+  },
+  {
+    "idx": 6,
+    "image_path": "agibot/1_mark_0.2_0.52.jpg",
+    "lang": "Move the trolley to the left.",
+    "best_model": "o3",
+    "best_score": 3.167,
+    "best_trajectory": [
+      {
+        "x": 0.2,
+        "y": 0.52
+      },
+      {
+        "x": 0.23,
+        "y": 0.6
+      },
+      {
+        "x": 0.28,
+        "y": 0.75
+      },
+      {
+        "x": 0.22,
+        "y": 0.75
+      },
+      {
+        "x": 0.14,
+        "y": 0.75
+      },
+      {
+        "x": 0.14,
+        "y": 0.62
+      }
+    ],
+    "all_scores": {
+      "claude-opus-4-1": 1.833,
+      "claude-sonnet-4": 1.0,
+      "gemini-3-pro-image-preview": 2.333,
+      "gemini-3-pro-preview": 3.0,
+      "gpt-5": 1.667,
+      "gpt-5-mini": 2.0,
+      "o3": 3.167,
+      "qwen3-max": 1.833
+    },
+    "reselected": true
+  },
+  {
+    "idx": 7,
+    "image_path": "agibot/2_mark_0.3_0.77.jpg",
+    "lang": "Wipe the surface of the toilet lid with a cloth.",
+    "best_model": "claude-sonnet-4",
+    "best_score": 4.4,
+    "best_trajectory": [
+      {
+        "x": 0.3,
+        "y": 0.77
+      },
+      {
+        "x": 0.15,
+        "y": 0.77
+      },
+      {
+        "x": 0.75,
+        "y": 0.77
+      },
+      {
+        "x": 0.75,
+        "y": 0.7
+      },
+      {
+        "x": 0.15,
+        "y": 0.7
+      },
+      {
+        "x": 0.15,
+        "y": 0.63
+      },
+      {
+        "x": 0.75,
+        "y": 0.63
+      },
+      {
+        "x": 0.75,
+        "y": 0.56
+      },
+      {
+        "x": 0.15,
+        "y": 0.56
+      },
+      {
+        "x": 0.15,
+        "y": 0.49
+      },
+      {
+        "x": 0.75,
+        "y": 0.49
+      },
+      {
+        "x": 0.45,
+        "y": 0.49
+      }
+    ],
+    "all_scores": {
+      "claude-sonnet-4": 4.4,
+      "gemini-3-pro-preview": 2.167,
+      "gpt-5": 4.2,
+      "gpt-5-mini": 4.0,
+      "o3": 2.8,
+      "qwen3-max": 3.0,
+      "claude-opus-4-1": 4.4
+    }
+  },
+  {
+    "idx": 8,
+    "image_path": "agibot/2_mark_0.3_0.77.jpg",
+    "lang": "Wipe the tank lid of the  toilet with a cloth.",
+    "best_model": "gpt-5",
+    "best_score": 4.6,
+    "best_trajectory": [
+      {
+        "x": 0.3,
+        "y": 0.77
+      },
+      {
+        "x": 0.32,
+        "y": 0.7
+      },
+      {
+        "x": 0.34,
+        "y": 0.62
+      },
+      {
+        "x": 0.36,
+        "y": 0.54
+      },
+      {
+        "x": 0.36,
+        "y": 0.46
+      },
+      {
+        "x": 0.34,
+        "y": 0.38
+      },
+      {
+        "x": 0.33,
+        "y": 0.33
+      },
+      {
+        "x": 0.32,
+        "y": 0.28
+      },
+      {
+        "x": 0.18,
+        "y": 0.28
+      },
+      {
+        "x": 0.48,
+        "y": 0.28
+      },
+      {
+        "x": 0.48,
+        "y": 0.25
+      },
+      {
+        "x": 0.18,
+        "y": 0.25
+      },
+      {
+        "x": 0.18,
+        "y": 0.22
+      },
+      {
+        "x": 0.46,
+        "y": 0.22
+      },
+      {
+        "x": 0.46,
+        "y": 0.3
+      },
+      {
+        "x": 0.2,
+        "y": 0.3
+      },
+      {
+        "x": 0.32,
+        "y": 0.27
+      },
+      {
+        "x": 0.34,
+        "y": 0.35
+      },
+      {
+        "x": 0.36,
+        "y": 0.45
+      },
+      {
+        "x": 0.36,
+        "y": 0.55
+      },
+      {
+        "x": 0.34,
+        "y": 0.65
+      },
+      {
+        "x": 0.31,
+        "y": 0.74
+      },
+      {
+        "x": 0.3,
+        "y": 0.77
+      }
+    ],
+    "all_scores": {
+      "claude-sonnet-4": 3.4,
+      "gemini-3-pro-preview": 3.0,
+      "gpt-5": 4.6,
+      "gpt-5-mini": 3.8,
+      "o3": 3.0,
+      "qwen3-max": 1.0,
+      "claude-opus-4-1": 4.2
+    }
+  },
+  {
+    "idx": 9,
+    "image_path": "agibot/2_mark_0.3_0.77.jpg",
+    "lang": "lift the toilet lid to open it",
+    "best_model": "gpt-5-mini",
+    "best_score": 3.6,
+    "best_trajectory": [
+      {
+        "x": 0.3,
+        "y": 0.77
+      },
+      {
+        "x": 0.35,
+        "y": 0.72
+      },
+      {
+        "x": 0.45,
+        "y": 0.66
+      },
+      {
+        "x": 0.5,
+        "y": 0.6
+      },
+      {
+        "x": 0.48,
+        "y": 0.5
+      },
+      {
+        "x": 0.5,
+        "y": 0.4
+      },
+      {
+        "x": 0.5,
+        "y": 0.22
+      }
+    ],
+    "all_scores": {
+      "gemini-3-pro-preview": 2.167,
+      "gemini-3-pro-image-preview": 2.0,
+      "gpt-5": 1.833,
+      "gpt-5-mini": 3.6,
+      "o3": 3.0,
+      "claude-sonnet-4": 2.2,
+      "claude-opus-4-1": 2.4,
+      "qwen3-max": 2.5
+    },
+    "reselected": true,
+    "enhanced_retry": true
+  },
+  {
+    "idx": 10,
+    "image_path": "agibot/2_mark_0.3_0.77.jpg",
+    "lang": "place the cleaning cloth into a bucket after wiping",
+    "best_model": "claude-opus-4-1",
+    "best_score": 3.5,
+    "best_trajectory": [
+      {
+        "x": 0.3,
+        "y": 0.77
+      },
+      {
+        "x": 0.3,
+        "y": 0.65
+      },
+      {
+        "x": 0.25,
+        "y": 0.6
+      },
+      {
+        "x": 0.35,
+        "y": 0.6
+      },
+      {
+        "x": 0.35,
+        "y": 0.7
+      },
+      {
+        "x": 0.25,
+        "y": 0.7
+      },
+      {
+        "x": 0.3,
+        "y": 0.65
+      },
+      {
+        "x": 0.45,
+        "y": 0.65
+      },
+      {
+        "x": 0.6,
+        "y": 0.7
+      },
+      {
+        "x": 0.75,
+        "y": 0.75
+      },
+      {
+        "x": 0.78,
+        "y": 0.78
+      }
+    ],
+    "all_scores": {
+      "gemini-3-pro-preview": 3.429,
+      "gpt-5": 2.833,
+      "gpt-5-mini": 1.667,
+      "o3": 3.0,
+      "claude-sonnet-4": 3.167,
+      "claude-opus-4-1": 3.5,
+      "qwen3-max": 3.333
+    },
+    "reselected": true,
+    "enhanced_retry": true
+  },
+  {
+    "idx": 11,
+    "image_path": "agibot/2_mark_0.3_0.77.jpg",
+    "lang": "press the flush button on top of the toilet",
+    "best_model": "gemini-3-pro-preview",
+    "best_score": 4.143,
+    "best_trajectory": [
+      {
+        "x": 0.3,
+        "y": 0.77
+      },
+      {
+        "x": 0.28,
+        "y": 0.64
+      },
+      {
+        "x": 0.25,
+        "y": 0.51
+      },
+      {
+        "x": 0.23,
+        "y": 0.38
+      },
+      {
+        "x": 0.2,
+        "y": 0.26
+      },
+      {
+        "x": 0.18,
+        "y": 0.14
+      }
+    ],
+    "all_scores": {
+      "claude-sonnet-4": 2.833,
+      "gemini-3-pro-preview": 4.143,
+      "gpt-5": 3.8,
+      "gpt-5-mini": 3.667,
+      "o3": 4.0,
+      "qwen3-max": 1.333,
+      "claude-opus-4-1": 4.0
+    }
+  },
+  {
+    "idx": 12,
+    "image_path": "agibot/3_mark_0.74_0.79.jpg",
+    "lang": "Pick up the coke bottle and place it to the left of the ice red tea bottle.",
+    "best_model": "gemini-3-pro-preview",
+    "best_score": 4.286,
+    "best_trajectory": [
+      {
+        "x": 0.74,
+        "y": 0.79
+      },
+      {
+        "x": 0.6,
+        "y": 0.62
+      },
+      {
+        "x": 0.45,
+        "y": 0.45
+      },
+      {
+        "x": 0.45,
+        "y": 0.35
+      },
+      {
+        "x": 0.22,
+        "y": 0.35
+      },
+      {
+        "x": 0.22,
+        "y": 0.5
+      }
+    ],
+    "all_scores": {
+      "claude-sonnet-4": 2.167,
+      "gemini-3-pro-preview": 4.286,
+      "gpt-5": 3.833,
+      "gpt-5-mini": 2.0,
+      "o3": 3.667,
+      "qwen3-max": 3.0,
+      "claude-opus-4-1": 4.0
+    }
+  },
+  {
+    "idx": 13,
+    "image_path": "agibot/3_mark_0.74_0.79.jpg",
+    "lang": "Pick up the coke bottle and place it to the right space on the table",
+    "best_model": "gemini-3-pro-preview",
+    "best_score": 4.167,
+    "best_trajectory": [
+      {
+        "x": 0.74,
+        "y": 0.79
+      },
+      {
+        "x": 0.62,
+        "y": 0.6
+      },
+      {
+        "x": 0.52,
+        "y": 0.48
+      },
+      {
+        "x": 0.45,
+        "y": 0.42
+      },
+      {
+        "x": 0.45,
+        "y": 0.32
+      },
+      {
+        "x": 0.65,
+        "y": 0.32
+      },
+      {
+        "x": 0.65,
+        "y": 0.45
+      }
+    ],
+    "all_scores": {
+      "claude-sonnet-4": 2.4,
+      "gemini-3-pro-preview": 4.167,
+      "gpt-5": 3.6,
+      "gpt-5-mini": 2.2,
+      "o3": 3.6,
+      "qwen3-max": 2.4,
+      "claude-opus-4-1": 3.4
+    }
+  },
+  {
+    "idx": 14,
+    "image_path": "agibot/4_mark_0.73_0.64.jpg",
+    "lang": "Lift the tray.",
+    "best_model": "claude-sonnet-4",
+    "best_score": 2.667,
+    "best_trajectory": [
+      {
+        "x": 0.73,
+        "y": 0.64
+      },
+      {
+        "x": 0.68,
+        "y": 0.58
+      },
+      {
+        "x": 0.68,
+        "y": 0.45
+      }
+    ],
+    "all_scores": {
+      "claude-opus-4-1": 2.333,
+      "claude-sonnet-4": 2.667,
+      "gemini-3-pro-preview": 2.286,
+      "gpt-5": 2.4,
+      "gpt-5-mini": 1.5,
+      "o3": 2.667,
+      "qwen3-max": 2.333
+    },
+    "reselected": true
+  },
+  {
+    "idx": 15,
+    "image_path": "agibot/4_mark_0.73_0.64.jpg",
+    "lang": "pick up the fork from the orange bowl and place it on the tray",
+    "best_model": "gemini-3-pro-preview",
+    "best_score": 3.833,
+    "best_trajectory": [
+      {
+        "x": 0.73,
+        "y": 0.64
+      },
+      {
+        "x": 0.69,
+        "y": 0.45
+      },
+      {
+        "x": 0.64,
+        "y": 0.3
+      },
+      {
+        "x": 0.59,
+        "y": 0.22
+      },
+      {
+        "x": 0.6,
+        "y": 0.35
+      },
+      {
+        "x": 0.6,
+        "y": 0.55
+      },
+      {
+        "x": 0.57,
+        "y": 0.72
+      }
+    ],
+    "all_scores": {
+      "claude-sonnet-4": 3.4,
+      "gemini-3-pro-preview": 3.833,
+      "gpt-5": 3.6,
+      "gpt-5-mini": 2.8,
+      "o3": 3.4,
+      "qwen3-max": 1.6,
+      "claude-opus-4-1": 3.4
+    }
+  },
+  {
+    "idx": 16,
+    "image_path": "agibot/4_mark_0.73_0.64.jpg",
+    "lang": "move the crumpled tissue from the table into the mug",
+    "best_model": "gemini-3-pro-preview",
+    "best_score": 3.714,
+    "best_trajectory": [
+      {
+        "x": 0.73,
+        "y": 0.64
+      },
+      {
+        "x": 0.7,
+        "y": 0.53
+      },
+      {
+        "x": 0.66,
+        "y": 0.41
+      },
+      {
+        "x": 0.54,
+        "y": 0.39
+      },
+      {
+        "x": 0.41,
+        "y": 0.36
+      }
+    ],
+    "all_scores": {
+      "gemini-3-pro-preview": 3.714,
+      "gpt-5": 3.167,
+      "gpt-5-mini": 3.5,
+      "o3": 2.667,
+      "claude-sonnet-4": 1.667,
+      "claude-opus-4-1": 2.0,
+      "qwen3-max": 2.833
+    },
+    "reselected": true,
+    "enhanced_retry": true
+  },
+  {
+    "idx": 17,
+    "image_path": "agibot/4_mark_0.73_0.64.jpg",
+    "lang": "pick up the orange bowl and place it onto the tray",
+    "best_model": "gemini-3-pro-preview",
+    "best_score": 4.6,
+    "best_trajectory": [
+      {
+        "x": 0.73,
+        "y": 0.64
+      },
+      {
+        "x": 0.66,
+        "y": 0.5
+      },
+      {
+        "x": 0.6,
+        "y": 0.4
+      },
+      {
+        "x": 0.55,
+        "y": 0.32
+      },
+      {
+        "x": 0.55,
+        "y": 0.52
+      },
+      {
+        "x": 0.55,
+        "y": 0.72
+      }
+    ],
+    "all_scores": {
+      "claude-opus-4-1": 3.6,
+      "gemini-3-pro-preview": 4.6,
+      "gpt-5": 3.75,
+      "gpt-5-mini": 2.0,
+      "o3": 3.25,
+      "qwen3-max": 2.0,
+      "claude-sonnet-4": 3.5
+    }
+  },
+  {
+    "idx": 18,
+    "image_path": "agibot/4_mark_0.73_0.64.jpg",
+    "lang": "arrange the tray neatly in the center of the table",
+    "best_model": "qwen3-max",
+    "best_score": 3.0,
+    "best_trajectory": [
+      {
+        "x": 0.73,
+        "y": 0.64
+      },
+      {
+        "x": 0.71,
+        "y": 0.62
+      },
+      {
+        "x": 0.65,
+        "y": 0.58
+      },
+      {
+        "x": 0.6,
+        "y": 0.54
+      },
+      {
+        "x": 0.55,
+        "y": 0.52
+      },
+      {
+        "x": 0.52,
+        "y": 0.51
+      },
+      {
+        "x": 0.5,
+        "y": 0.5
+      }
+    ],
+    "all_scores": {
+      "claude-opus-4-1": 2.167,
+      "claude-sonnet-4": 2.0,
+      "gemini-3-pro-image-preview": 1.333,
+      "gemini-3-pro-preview": 1.857,
+      "gpt-5": 1.5,
+      "gpt-5-mini": 2.667,
+      "o3": 2.333,
+      "qwen3-max": 3.0
+    },
+    "reselected": true
+  },
+  {
+    "idx": 19,
+    "image_path": "agibot/4_mark_0.73_0.64.jpg",
+    "lang": "pick up the empty mug and place it inside the tray",
+    "best_model": "gemini-3-pro-preview",
+    "best_score": 4.286,
+    "best_trajectory": [
+      {
+        "x": 0.73,
+        "y": 0.64
+      },
+      {
+        "x": 0.64,
+        "y": 0.57
+      },
+      {
+        "x": 0.55,
+        "y": 0.5
+      },
+      {
+        "x": 0.45,
+        "y": 0.42
+      },
+      {
+        "x": 0.49,
+        "y": 0.52
+      },
+      {
+        "x": 0.53,
+        "y": 0.62
+      },
+      {
+        "x": 0.56,
+        "y": 0.72
+      }
+    ],
+    "all_scores": {
+      "claude-sonnet-4": 3.5,
+      "gemini-3-pro-preview": 4.286,
+      "gpt-5": 3.333,
+      "gpt-5-mini": 2.0,
+      "o3": 2.667,
+      "qwen3-max": 2.5,
+      "claude-opus-4-1": 4.0
+    }
+  },
+  {
+    "idx": 20,
+    "image_path": "agibot/5_mark_0.74_0.74.jpg",
+    "lang": "Reach to the key on the left gripper",
+    "best_model": "gemini-3-pro-image-preview",
+    "best_score": 4.333,
+    "best_trajectory": [
+      {
+        "x": 0.74,
+        "y": 0.74
+      },
+      {
+        "x": 0.65,
+        "y": 0.73
+      },
+      {
+        "x": 0.55,
+        "y": 0.72
+      },
+      {
+        "x": 0.45,
+        "y": 0.71
+      },
+      {
+        "x": 0.35,
+        "y": 0.7
+      }
+    ],
+    "all_scores": {
+      "claude-sonnet-4": 3.4,
+      "gemini-3-pro-image-preview": 4.333,
+      "gemini-3-pro-preview": 3.833,
+      "gpt-5": 4.0,
+      "gpt-5-mini": 3.6,
+      "o3": 3.4,
+      "qwen3-max": 4.2,
+      "claude-opus-4-1": 3.4
+    }
+  },
+  {
+    "idx": 21,
+    "image_path": "agibot/5_mark_0.74_0.74.jpg",
+    "lang": "Open the door",
+    "best_model": "claude-opus-4-1",
+    "best_score": 3.5,
+    "best_trajectory": [
+      {
+        "x": 0.74,
+        "y": 0.74
+      },
+      {
+        "x": 0.65,
+        "y": 0.68
+      },
+      {
+        "x": 0.55,
+        "y": 0.62
+      },
+      {
+        "x": 0.45,
+        "y": 0.56
+      },
+      {
+        "x": 0.35,
+        "y": 0.52
+      },
+      {
+        "x": 0.25,
+        "y": 0.5
+      },
+      {
+        "x": 0.25,
+        "y": 0.55
+      },
+      {
+        "x": 0.3,
+        "y": 0.55
+      },
+      {
+        "x": 0.35,
+        "y": 0.55
+      },
+      {
+        "x": 0.4,
+        "y": 0.55
+      },
+      {
+        "x": 0.45,
+        "y": 0.55
+      }
+    ],
+    "all_scores": {
+      "claude-sonnet-4": 3.167,
+      "gemini-3-pro-preview": 2.714,
+      "gpt-5": 3.4,
+      "gpt-5-mini": 3.333,
+      "o3": 2.833,
+      "qwen3-max": 1.333,
+      "claude-opus-4-1": 3.5
+    }
+  },
+  {
+    "idx": 22,
+    "image_path": "droid/0_mark_0.17_0.4.jpg",
+    "lang": "Press the button on the water dispenser to stop the water flow.",
+    "best_model": "o3",
+    "best_score": 4.333,
+    "best_trajectory": [
+      {
+        "x": 0.17,
+        "y": 0.4
+      },
+      {
+        "x": 0.17,
+        "y": 0.3
+      },
+      {
+        "x": 0.4,
+        "y": 0.3
+      },
+      {
+        "x": 0.55,
+        "y": 0.25
+      },
+      {
+        "x": 0.55,
+        "y": 0.18
+      },
+      {
+        "x": 0.55,
+        "y": 0.2
+      },
+      {
+        "x": 0.55,
+        "y": 0.18
+      }
+    ],
+    "all_scores": {
+      "claude-opus-4-1": 2.75,
+      "claude-sonnet-4": 2.5,
+      "gemini-3-pro-image-preview": 3.75,
+      "gemini-3-pro-preview": 4.0,
+      "gpt-5-mini": 3.0,
+      "o3": 4.333,
+      "qwen3-max": 1.0,
+      "gpt-5": 4.0
+    }
+  },
+  {
+    "idx": 23,
+    "image_path": "droid/0_mark_0.17_0.4.jpg",
+    "lang": "Pick up the white cup and place it on the table.",
+    "best_model": "gpt-5-mini",
+    "best_score": 3.5,
+    "best_trajectory": [
+      {
+        "x": 0.17,
+        "y": 0.4
+      },
+      {
+        "x": 0.28,
+        "y": 0.34
+      },
+      {
+        "x": 0.45,
+        "y": 0.32
+      },
+      {
+        "x": 0.66,
+        "y": 0.33
+      },
+      {
+        "x": 0.67,
+        "y": 0.37
+      },
+      {
+        "x": 0.67,
+        "y": 0.3
+      },
+      {
+        "x": 0.52,
+        "y": 0.34
+      },
+      {
+        "x": 0.52,
+        "y": 0.39
+      },
+      {
+        "x": 0.52,
+        "y": 0.42
+      },
+      {
+        "x": 0.3,
+        "y": 0.44
+      }
+    ],
+    "all_scores": {
+      "gemini-3-pro-preview": 3.167,
+      "gemini-3-pro-image-preview": 2.5,
+      "gpt-5": 2.833,
+      "gpt-5-mini": 3.5,
+      "claude-sonnet-4": 2.167,
+      "claude-opus-4-1": 1.833,
+      "qwen3-max": 2.333
+    },
+    "reselected": true,
+    "enhanced_retry": true
+  },
+  {
+    "idx": 24,
+    "image_path": "droid/1_mark_0.36_0.27.jpg",
+    "lang": "Turn off the faucet to stop the flow of water.",
+    "best_model": "gpt-5",
+    "best_score": 3.667,
+    "best_trajectory": [
+      {
+        "x": 0.36,
+        "y": 0.27
+      },
+      {
+        "x": 0.48,
+        "y": 0.28
+      },
+      {
+        "x": 0.56,
+        "y": 0.32
+      },
+      {
+        "x": 0.62,
+        "y": 0.38
+      },
+      {
+        "x": 0.69,
+        "y": 0.45
+      },
+      {
+        "x": 0.67,
+        "y": 0.5
+      },
+      {
+        "x": 0.64,
+        "y": 0.54
+      },
+      {
+        "x": 0.61,
+        "y": 0.58
+      },
+      {
+        "x": 0.58,
+        "y": 0.5
+      }
+    ],
+    "all_scores": {
+      "claude-opus-4-1": 3.25,
+      "claude-sonnet-4": 2.25,
+      "gemini-3-pro-preview": 3.5,
+      "gpt-5-mini": 2.0,
+      "o3": 3.333,
+      "qwen3-max": 1.0,
+      "gpt-5": 3.667
+    }
+  },
+  {
+    "idx": 25,
+    "image_path": "droid/1_mark_0.36_0.27.jpg",
+    "lang": "Pick up the right ruber glove and place it on the table.",
+    "best_model": "o3",
+    "best_score": 3.714,
+    "best_trajectory": [
+      {
+        "x": 0.36,
+        "y": 0.27
+      },
+      {
+        "x": 0.36,
+        "y": 0.2
+      },
+      {
+        "x": 0.25,
+        "y": 0.25
+      },
+      {
+        "x": 0.2,
+        "y": 0.4
+      },
+      {
+        "x": 0.18,
+        "y": 0.6
+      },
+      {
+        "x": 0.18,
+        "y": 0.63
+      },
+      {
+        "x": 0.18,
+        "y": 0.5
+      },
+      {
+        "x": 0.18,
+        "y": 0.4
+      },
+      {
+        "x": 0.6,
+        "y": 0.4
+      },
+      {
+        "x": 0.75,
+        "y": 0.4
+      },
+      {
+        "x": 0.75,
+        "y": 0.55
+      },
+      {
+        "x": 0.75,
+        "y": 0.6
+      },
+      {
+        "x": 0.75,
+        "y": 0.45
+      }
+    ],
+    "all_scores": {
+      "claude-opus-4-1": 1.429,
+      "claude-sonnet-4": 2.143,
+      "gemini-3-pro-preview": 3.667,
+      "gpt-5": 2.286,
+      "gpt-5-mini": 2.0,
+      "o3": 3.714,
+      "qwen3-max": 1.143
+    },
+    "reselected": true
+  },
+  {
+    "idx": 26,
+    "image_path": "droid/2_mark_0.32_0.21.jpg",
+    "lang": "Clean the table with the cloth",
+    "best_model": "gpt-5",
+    "best_score": 4.333,
+    "best_trajectory": [
+      {
+        "x": 0.32,
+        "y": 0.21
+      },
+      {
+        "x": 0.4,
+        "y": 0.25
+      },
+      {
+        "x": 0.52,
+        "y": 0.32
+      },
+      {
+        "x": 0.64,
+        "y": 0.46
+      },
+      {
+        "x": 0.66,
+        "y": 0.6
+      },
+      {
+        "x": 0.5,
+        "y": 0.55
+      },
+      {
+        "x": 0.92,
+        "y": 0.55
+      },
+      {
+        "x": 0.92,
+        "y": 0.62
+      },
+      {
+        "x": 0.52,
+        "y": 0.62
+      },
+      {
+        "x": 0.52,
+        "y": 0.69
+      },
+      {
+        "x": 0.92,
+        "y": 0.69
+      },
+      {
+        "x": 0.92,
+        "y": 0.76
+      },
+      {
+        "x": 0.52,
+        "y": 0.76
+      },
+      {
+        "x": 0.7,
+        "y": 0.62
+      }
+    ],
+    "all_scores": {
+      "claude-opus-4-1": 4.0,
+      "claude-sonnet-4": 3.25,
+      "gemini-3-pro-preview": 3.25,
+      "gpt-5-mini": 2.333,
+      "o3": 2.667,
+      "qwen3-max": 1.667,
+      "gpt-5": 4.333
+    }
+  },
+  {
+    "idx": 27,
+    "image_path": "droid/3_mark_0.17_0.41.jpg",
+    "lang": "Pick up the cup under the dirnking machine and place it on the table.",
+    "best_model": "gpt-5",
+    "best_score": 3.833,
+    "best_trajectory": [
+      {
+        "x": 0.22,
+        "y": 0.42
+      },
+      {
+        "x": 0.35,
+        "y": 0.42
+      },
+      {
+        "x": 0.5,
+        "y": 0.41
+      },
+      {
+        "x": 0.6,
+        "y": 0.41
+      },
+      {
+        "x": 0.64,
+        "y": 0.41
+      },
+      {
+        "x": 0.67,
+        "y": 0.41
+      },
+      {
+        "x": 0.6,
+        "y": 0.35
+      },
+      {
+        "x": 0.54,
+        "y": 0.35
+      },
+      {
+        "x": 0.5,
+        "y": 0.36
+      },
+      {
+        "x": 0.49,
+        "y": 0.44
+      },
+      {
+        "x": 0.49,
+        "y": 0.36
+      },
+      {
+        "x": 0.4,
+        "y": 0.36
+      }
+    ],
+    "all_scores": {
+      "gemini-3-pro-preview": 2.667,
+      "gpt-5": 3.833,
+      "gpt-5-mini": 2.4,
+      "o3": 3.0,
+      "claude-sonnet-4": 3.2,
+      "claude-opus-4-1": 2.2,
+      "qwen3-max": 3.0
+    },
+    "reselected": true,
+    "enhanced_retry": true
+  },
+  {
+    "idx": 28,
+    "image_path": "droid/4_mark_0.29_0.27.jpg",
+    "lang": "Take a piece of tissue from the green tissue box.",
+    "best_model": "claude-sonnet-4",
+    "best_score": 4.2,
+    "best_trajectory": [
+      {
+        "x": 0.29,
+        "y": 0.27
+      },
+      {
+        "x": 0.55,
+        "y": 0.35
+      },
+      {
+        "x": 0.55,
+        "y": 0.38
+      },
+      {
+        "x": 0.55,
+        "y": 0.3
+      }
+    ],
+    "all_scores": {
+      "claude-opus-4-1": 3.6,
+      "claude-sonnet-4": 4.2,
+      "gemini-3-pro-preview": 3.8,
+      "gpt-5": 3.0,
+      "gpt-5-mini": 3.25,
+      "qwen3-max": 1.75,
+      "gemini-3-pro-image-preview": 2.25,
+      "o3": 2.333
+    }
+  },
+  {
+    "idx": 29,
+    "image_path": "droid/4_mark_0.29_0.27.jpg",
+    "lang": "Pick up the red cup and place it on the table.",
+    "best_model": "gemini-3-pro-preview",
+    "best_score": 3.667,
+    "best_trajectory": [
+      {
+        "x": 0.29,
+        "y": 0.27
+      },
+      {
+        "x": 0.45,
+        "y": 0.25
+      },
+      {
+        "x": 0.62,
+        "y": 0.25
+      },
+      {
+        "x": 0.62,
+        "y": 0.36
+      },
+      {
+        "x": 0.62,
+        "y": 0.25
+      },
+      {
+        "x": 0.45,
+        "y": 0.35
+      },
+      {
+        "x": 0.45,
+        "y": 0.5
+      }
+    ],
+    "all_scores": {
+      "gemini-3-pro-preview": 3.667,
+      "gpt-5": 2.667,
+      "gpt-5-mini": 2.8,
+      "o3": 3.0,
+      "claude-sonnet-4": 2.4,
+      "claude-opus-4-1": 3.0,
+      "qwen3-max": 3.6
+    },
+    "reselected": true,
+    "enhanced_retry": true
+  },
+  {
+    "idx": 30,
+    "image_path": "rt/0_mark_0.92_0.33.jpg",
+    "lang": "Pick up the bottle on the table.",
+    "best_model": "gemini-3-pro-preview",
+    "best_score": 4.0,
+    "best_trajectory": [
+      {
+        "x": 0.92,
+        "y": 0.33
+      },
+      {
+        "x": 0.78,
+        "y": 0.35
+      },
+      {
+        "x": 0.64,
+        "y": 0.39
+      },
+      {
+        "x": 0.5,
+        "y": 0.45
+      },
+      {
+        "x": 0.36,
+        "y": 0.52
+      }
+    ],
+    "all_scores": {
+      "claude-sonnet-4": 3.833,
+      "gemini-3-pro-preview": 4.0,
+      "gpt-5": 2.333,
+      "gpt-5-mini": 1.833,
+      "o3": 3.333,
+      "qwen3-max": 2.333,
+      "claude-opus-4-1": 3.667
+    }
+  },
+  {
+    "idx": 31,
+    "image_path": "rt/0_mark_0.92_0.33.jpg",
+    "lang": "Pick up the green chip bag on the table.",
+    "best_model": "gemini-3-pro-preview",
+    "best_score": 4.714,
+    "best_trajectory": [
+      {
+        "x": 0.92,
+        "y": 0.33
+      },
+      {
+        "x": 0.86,
+        "y": 0.38
+      },
+      {
+        "x": 0.79,
+        "y": 0.43
+      },
+      {
+        "x": 0.73,
+        "y": 0.49
+      },
+      {
+        "x": 0.66,
+        "y": 0.54
+      }
+    ],
+    "all_scores": {
+      "claude-sonnet-4": 4.0,
+      "gemini-3-pro-preview": 4.714,
+      "gpt-5": 3.833,
+      "gpt-5-mini": 2.667,
+      "o3": 3.333,
+      "qwen3-max": 1.167,
+      "claude-opus-4-1": 2.6
+    }
+  },
+  {
+    "idx": 32,
+    "image_path": "rt/1_mark_0.91_0.27.jpg",
+    "lang": "Pick up the white bowl on the table and put it in the botton drawer.",
+    "best_model": "claude-opus-4-1",
+    "best_score": 4.2,
+    "best_trajectory": [
+      {
+        "x": 0.91,
+        "y": 0.27
+      },
+      {
+        "x": 0.7,
+        "y": 0.25
+      },
+      {
+        "x": 0.5,
+        "y": 0.24
+      },
+      {
+        "x": 0.35,
+        "y": 0.23
+      },
+      {
+        "x": 0.35,
+        "y": 0.26
+      },
+      {
+        "x": 0.35,
+        "y": 0.22
+      },
+      {
+        "x": 0.35,
+        "y": 0.35
+      },
+      {
+        "x": 0.4,
+        "y": 0.45
+      },
+      {
+        "x": 0.45,
+        "y": 0.55
+      },
+      {
+        "x": 0.5,
+        "y": 0.65
+      },
+      {
+        "x": 0.5,
+        "y": 0.7
+      }
+    ],
+    "all_scores": {
+      "claude-sonnet-4": 3.6,
+      "gemini-3-pro-preview": 3.0,
+      "gpt-5": 2.6,
+      "gpt-5-mini": 3.0,
+      "o3": 3.667,
+      "qwen3-max": 2.4,
+      "claude-opus-4-1": 4.2
+    }
+  },
+  {
+    "idx": 33,
+    "image_path": "rt/1_mark_0.91_0.27.jpg",
+    "lang": "open the top drawer",
+    "best_model": "gpt-5",
+    "best_score": 3.143,
+    "best_trajectory": [
+      {
+        "x": 0.85,
+        "y": 0.28
+      },
+      {
+        "x": 0.7,
+        "y": 0.32
+      },
+      {
+        "x": 0.55,
+        "y": 0.38
+      },
+      {
+        "x": 0.5,
+        "y": 0.45
+      },
+      {
+        "x": 0.5,
+        "y": 0.53
+      },
+      {
+        "x": 0.5,
+        "y": 0.6
+      }
+    ],
+    "all_scores": {
+      "gemini-3-pro-preview": 2.143,
+      "gemini-3-pro-image-preview": 1.714,
+      "gpt-5": 3.143,
+      "gpt-5-mini": 2.571,
+      "o3": 3.143,
+      "claude-sonnet-4": 1.571,
+      "qwen3-max": 2.143,
+      "claude-opus-4-1": 2.286
+    },
+    "reselected": true,
+    "enhanced_retry": true
+  },
+  {
+    "idx": 34,
+    "image_path": "rt/2_mark_0.91_0.3.jpg",
+    "lang": "Close the top drawer by pushing the handle.",
+    "best_model": "o3",
+    "best_score": 2.667,
+    "best_trajectory": [
+      {
+        "x": 0.8,
+        "y": 0.4
+      },
+      {
+        "x": 0.65,
+        "y": 0.5
+      },
+      {
+        "x": 0.56,
+        "y": 0.6
+      },
+      {
+        "x": 0.53,
+        "y": 0.63
+      },
+      {
+        "x": 0.53,
+        "y": 0.5
+      }
+    ],
+    "all_scores": {
+      "gemini-3-pro-preview": 2.429,
+      "gpt-5": 1.5,
+      "gpt-5-mini": 2.167,
+      "o3": 2.667,
+      "claude-sonnet-4": 2.167,
+      "claude-opus-4-1": 2.5,
+      "qwen3-max": 2.5
+    },
+    "reselected": true,
+    "enhanced_retry": true
+  },
+  {
+    "idx": 35,
+    "image_path": "rt/3_mark_0.91_0.28.jpg",
+    "lang": "Pick up the green soda can on the table and put it to the left of the sliver can",
+    "best_model": "gemini-3-pro-preview",
+    "best_score": 4.0,
+    "best_trajectory": [
+      {
+        "x": 0.91,
+        "y": 0.28
+      },
+      {
+        "x": 0.75,
+        "y": 0.27
+      },
+      {
+        "x": 0.59,
+        "y": 0.25
+      },
+      {
+        "x": 0.5,
+        "y": 0.36
+      },
+      {
+        "x": 0.39,
+        "y": 0.48
+      },
+      {
+        "x": 0.28,
+        "y": 0.6
+      }
+    ],
+    "all_scores": {
+      "claude-sonnet-4": 2.167,
+      "gemini-3-pro-preview": 4.0,
+      "gpt-5": 2.667,
+      "gpt-5-mini": 2.167,
+      "o3": 4.0,
+      "qwen3-max": 2.667,
+      "claude-opus-4-1": 2.667
+    }
+  },
+  {
+    "idx": 36,
+    "image_path": "rt/4_mark_0.87_0.33.jpg",
+    "lang": "Pick up the apple and put it to the left of the water bottle.",
+    "best_model": "gemini-3-pro-preview",
+    "best_score": 4.714,
+    "best_trajectory": [
+      {
+        "x": 0.87,
+        "y": 0.33
+      },
+      {
+        "x": 0.7,
+        "y": 0.47
+      },
+      {
+        "x": 0.52,
+        "y": 0.61
+      },
+      {
+        "x": 0.34,
+        "y": 0.75
+      },
+      {
+        "x": 0.33,
+        "y": 0.62
+      },
+      {
+        "x": 0.31,
+        "y": 0.48
+      },
+      {
+        "x": 0.3,
+        "y": 0.35
+      }
+    ],
+    "all_scores": {
+      "claude-sonnet-4": 2.833,
+      "gemini-3-pro-preview": 4.714,
+      "gpt-5": 3.167,
+      "gpt-5-mini": 3.833,
+      "o3": 4.333,
+      "qwen3-max": 1.833,
+      "claude-opus-4-1": 1.667
+    }
+  },
+  {
+    "idx": 37,
+    "image_path": "rt/4_mark_0.87_0.33.jpg",
+    "lang": "Pick up the apple and put it to the right of the water bottle.",
+    "best_model": "gpt-5-mini",
+    "best_score": 3.714,
+    "best_trajectory": [
+      {
+        "x": 0.87,
+        "y": 0.33
+      },
+      {
+        "x": 0.65,
+        "y": 0.3
+      },
+      {
+        "x": 0.4,
+        "y": 0.55
+      },
+      {
+        "x": 0.28,
+        "y": 0.62
+      },
+      {
+        "x": 0.28,
+        "y": 0.72
+      },
+      {
+        "x": 0.28,
+        "y": 0.6
+      },
+      {
+        "x": 0.45,
+        "y": 0.35
+      },
+      {
+        "x": 0.5,
+        "y": 0.25
+      },
+      {
+        "x": 0.6,
+        "y": 0.22
+      },
+      {
+        "x": 0.62,
+        "y": 0.28
+      },
+      {
+        "x": 0.75,
+        "y": 0.33
+      }
+    ],
+    "all_scores": {
+      "claude-opus-4-1": 1.857,
+      "claude-sonnet-4": 1.429,
+      "gemini-3-pro-preview": 3.429,
+      "gpt-5": 3.143,
+      "gpt-5-mini": 3.714,
+      "qwen3-max": 1.714
+    },
+    "reselected": true
+  },
+  {
+    "idx": 38,
+    "image_path": "rt/4_mark_0.87_0.33.jpg",
+    "lang": "Pick up the water bottle and put it to the right of the apple",
+    "best_model": "o3",
+    "best_score": 3.833,
+    "best_trajectory": [
+      {
+        "x": 0.87,
+        "y": 0.33
+      },
+      {
+        "x": 0.7,
+        "y": 0.25
+      },
+      {
+        "x": 0.5,
+        "y": 0.2
+      },
+      {
+        "x": 0.43,
+        "y": 0.18
+      },
+      {
+        "x": 0.43,
+        "y": 0.22
+      },
+      {
+        "x": 0.43,
+        "y": 0.15
+      },
+      {
+        "x": 0.45,
+        "y": 0.3
+      },
+      {
+        "x": 0.45,
+        "y": 0.6
+      },
+      {
+        "x": 0.45,
+        "y": 0.7
+      },
+      {
+        "x": 0.45,
+        "y": 0.75
+      },
+      {
+        "x": 0.45,
+        "y": 0.6
+      }
+    ],
+    "all_scores": {
+      "claude-sonnet-4": 3.6,
+      "gemini-3-pro-preview": 3.0,
+      "gpt-5": 2.5,
+      "gpt-5-mini": 2.667,
+      "o3": 3.833,
+      "qwen3-max": 1.5,
+      "claude-opus-4-1": 3.167
+    }
+  },
+  {
+    "idx": 39,
+    "image_path": "rt/4_mark_0.87_0.33.jpg",
+    "lang": "Pick up the water bottle and put it to the left of the apple",
+    "best_model": "gemini-3-pro-preview",
+    "best_score": 4.429,
+    "best_trajectory": [
+      {
+        "x": 0.87,
+        "y": 0.33
+      },
+      {
+        "x": 0.73,
+        "y": 0.3
+      },
+      {
+        "x": 0.59,
+        "y": 0.27
+      },
+      {
+        "x": 0.45,
+        "y": 0.25
+      },
+      {
+        "x": 0.38,
+        "y": 0.41
+      },
+      {
+        "x": 0.3,
+        "y": 0.57
+      },
+      {
+        "x": 0.22,
+        "y": 0.68
+      },
+      {
+        "x": 0.15,
+        "y": 0.73
+      }
+    ],
+    "all_scores": {
+      "claude-sonnet-4": 1.5,
+      "gemini-3-pro-preview": 4.429,
+      "gpt-5": 3.333,
+      "gpt-5-mini": 3.667,
+      "o3": 4.167,
+      "qwen3-max": 1.5,
+      "claude-opus-4-1": 3.167
+    }
+  },
+  {
+    "idx": 40,
+    "image_path": "rt/5_mark_0.9_0.33.jpg",
+    "lang": "Pick up the soda can in the drawer and put it on the vacant space on the top half of the table",
+    "best_model": "gemini-3-pro-preview",
+    "best_score": 4.571,
+    "best_trajectory": [
+      {
+        "x": 0.9,
+        "y": 0.33
+      },
+      {
+        "x": 0.8,
+        "y": 0.55
+      },
+      {
+        "x": 0.65,
+        "y": 0.75
+      },
+      {
+        "x": 0.55,
+        "y": 0.84
+      },
+      {
+        "x": 0.55,
+        "y": 0.6
+      },
+      {
+        "x": 0.5,
+        "y": 0.35
+      }
+    ],
+    "all_scores": {
+      "claude-sonnet-4": 3.333,
+      "gemini-3-pro-preview": 4.571,
+      "gpt-5": 2.833,
+      "gpt-5-mini": 2.833,
+      "qwen3-max": 2.833,
+      "claude-opus-4-1": 2.333
+    }
+  },
+  {
+    "idx": 41,
+    "image_path": "rt/5_mark_0.9_0.33.jpg",
+    "lang": "Pick up the blue chip bag and put it inside the drawer",
+    "best_model": "gemini-3-pro-preview",
+    "best_score": 4.714,
+    "best_trajectory": [
+      {
+        "x": 0.9,
+        "y": 0.33
+      },
+      {
+        "x": 0.75,
+        "y": 0.3
+      },
+      {
+        "x": 0.62,
+        "y": 0.28
+      },
+      {
+        "x": 0.62,
+        "y": 0.38
+      },
+      {
+        "x": 0.56,
+        "y": 0.58
+      },
+      {
+        "x": 0.5,
+        "y": 0.75
+      }
+    ],
+    "all_scores": {
+      "claude-sonnet-4": 2.6,
+      "gemini-3-pro-preview": 4.714,
+      "gpt-5": 3.333,
+      "gpt-5-mini": 4.0,
+      "o3": 4.333,
+      "qwen3-max": 2.333,
+      "claude-opus-4-1": 3.833
+    }
+  },
+  {
+    "idx": 42,
+    "image_path": "rt/5_mark_0.9_0.33.jpg",
+    "lang": "Open the top drawer by pulling the handle.",
+    "best_model": "claude-opus-4-1",
+    "best_score": 3.0,
+    "best_trajectory": [
+      {
+        "x": 0.9,
+        "y": 0.33
+      },
+      {
+        "x": 0.7,
+        "y": 0.34
+      },
+      {
+        "x": 0.5,
+        "y": 0.35
+      },
+      {
+        "x": 0.5,
+        "y": 0.4
+      },
+      {
+        "x": 0.5,
+        "y": 0.45
+      },
+      {
+        "x": 0.5,
+        "y": 0.5
+      },
+      {
+        "x": 0.5,
+        "y": 0.55
+      }
+    ],
+    "all_scores": {
+      "gemini-3-pro-preview": 2.333,
+      "gpt-5": 1.833,
+      "gpt-5-mini": 2.2,
+      "o3": 2.8,
+      "claude-sonnet-4": 2.4,
+      "claude-opus-4-1": 3.0,
+      "qwen3-max": 2.2
+    },
+    "reselected": true,
+    "enhanced_retry": true
+  },
+  {
+    "idx": 43,
+    "image_path": "rt/5_mark_0.9_0.33.jpg",
+    "lang": "Close the bottom drawer by pushing the handle.",
+    "best_model": "gemini-3-pro-preview",
+    "best_score": 3.4,
+    "best_trajectory": [
+      {
+        "x": 0.9,
+        "y": 0.33
+      },
+      {
+        "x": 0.88,
+        "y": 0.55
+      },
+      {
+        "x": 0.8,
+        "y": 0.75
+      },
+      {
+        "x": 0.65,
+        "y": 0.9
+      },
+      {
+        "x": 0.5,
+        "y": 0.96
+      },
+      {
+        "x": 0.5,
+        "y": 0.78
+      },
+      {
+        "x": 0.5,
+        "y": 0.6
+      }
+    ],
+    "all_scores": {
+      "gemini-3-pro-preview": 3.4,
+      "gpt-5": 2.2,
+      "gpt-5-mini": 1.75,
+      "o3": 2.8,
+      "claude-sonnet-4": 2.25,
+      "claude-opus-4-1": 3.0,
+      "qwen3-max": 1.25
+    },
+    "reselected": true,
+    "enhanced_retry": true
+  },
+  {
+    "idx": 44,
+    "image_path": "rt/9_mark_0.91_0.33.jpg",
+    "lang": "Pick one orange and put it on the table.",
+    "best_model": "gemini-3-pro-preview",
+    "best_score": 4.714,
+    "best_trajectory": [
+      {
+        "x": 0.91,
+        "y": 0.33
+      },
+      {
+        "x": 0.75,
+        "y": 0.26
+      },
+      {
+        "x": 0.6,
+        "y": 0.21
+      },
+      {
+        "x": 0.48,
+        "y": 0.18
+      },
+      {
+        "x": 0.52,
+        "y": 0.35
+      },
+      {
+        "x": 0.58,
+        "y": 0.5
+      },
+      {
+        "x": 0.62,
+        "y": 0.6
+      }
+    ],
+    "all_scores": {
+      "claude-sonnet-4": 2.833,
+      "gemini-3-pro-preview": 4.714,
+      "gpt-5": 2.667,
+      "gpt-5-mini": 3.0,
+      "o3": 4.0,
+      "qwen3-max": 2.667,
+      "claude-opus-4-1": 3.833
+    }
+  },
+  {
+    "idx": 45,
+    "image_path": "rt/9_mark_0.91_0.33.jpg",
+    "lang": "I am hungry, please put something on the table for me to eat.",
+    "best_model": "gpt-5-mini",
+    "best_score": 4.167,
+    "best_trajectory": [
+      {
+        "x": 0.91,
+        "y": 0.33
+      },
+      {
+        "x": 0.7,
+        "y": 0.3
+      },
+      {
+        "x": 0.55,
+        "y": 0.27
+      },
+      {
+        "x": 0.41,
+        "y": 0.22
+      },
+      {
+        "x": 0.36,
+        "y": 0.2
+      },
+      {
+        "x": 0.36,
+        "y": 0.18
+      },
+      {
+        "x": 0.5,
+        "y": 0.6
+      },
+      {
+        "x": 0.5,
+        "y": 0.66
+      },
+      {
+        "x": 0.6,
+        "y": 0.7
+      }
+    ],
+    "all_scores": {
+      "claude-sonnet-4": 3.667,
+      "gemini-3-pro-preview": 3.714,
+      "gpt-5": 3.0,
+      "gpt-5-mini": 4.167,
+      "o3": 2.167,
+      "qwen3-max": 3.5,
+      "claude-opus-4-1": 3.667
+    }
+  },
+  {
+    "idx": 46,
+    "image_path": "rt/10_mark_0.93_0.3.jpg",
+    "lang": "Clean the table using existing object on the table",
+    "best_model": "gpt-5",
+    "best_score": 5.0,
+    "best_trajectory": [
+      {
+        "x": 0.93,
+        "y": 0.3
+      },
+      {
+        "x": 0.86,
+        "y": 0.34
+      },
+      {
+        "x": 0.78,
+        "y": 0.38
+      },
+      {
+        "x": 0.72,
+        "y": 0.44
+      },
+      {
+        "x": 0.7,
+        "y": 0.45
+      },
+      {
+        "x": 0.72,
+        "y": 0.42
+      },
+      {
+        "x": 0.8,
+        "y": 0.28
+      },
+      {
+        "x": 0.26,
+        "y": 0.28
+      },
+      {
+        "x": 0.26,
+        "y": 0.34
+      },
+      {
+        "x": 0.8,
+        "y": 0.34
+      },
+      {
+        "x": 0.8,
+        "y": 0.46
+      },
+      {
+        "x": 0.26,
+        "y": 0.46
+      },
+      {
+        "x": 0.26,
+        "y": 0.58
+      },
+      {
+        "x": 0.8,
+        "y": 0.58
+      },
+      {
+        "x": 0.8,
+        "y": 0.66
+      },
+      {
+        "x": 0.26,
+        "y": 0.66
+      },
+      {
+        "x": 0.26,
+        "y": 0.68
+      },
+      {
+        "x": 0.8,
+        "y": 0.68
+      }
+    ],
+    "all_scores": {
+      "claude-sonnet-4": 2.833,
+      "gemini-3-pro-preview": 2.714,
+      "gpt-5": 5.0,
+      "gpt-5-mini": 2.333,
+      "o3": 3.0,
+      "qwen3-max": 4.0,
+      "claude-opus-4-1": 4.5
+    }
+  },
+  {
+    "idx": 47,
+    "image_path": "rt/11_mark_0.92_0.34.jpg",
+    "lang": "Pick up the coke on the top layer",
+    "best_model": "gpt-5-mini",
+    "best_score": 3.75,
+    "best_trajectory": [
+      {
+        "x": 0.92,
+        "y": 0.34
+      },
+      {
+        "x": 0.7,
+        "y": 0.34
+      },
+      {
+        "x": 0.5,
+        "y": 0.3
+      },
+      {
+        "x": 0.3,
+        "y": 0.26
+      },
+      {
+        "x": 0.2,
+        "y": 0.2
+      },
+      {
+        "x": 0.2,
+        "y": 0.24
+      },
+      {
+        "x": 0.45,
+        "y": 0.2
+      },
+      {
+        "x": 0.75,
+        "y": 0.3
+      }
+    ],
+    "all_scores": {
+      "gemini-3-pro-preview": 3.0,
+      "gemini-3-pro-image-preview": 2.25,
+      "gpt-5": 2.6,
+      "gpt-5-mini": 3.75,
+      "o3": 3.2,
+      "claude-sonnet-4": 2.5,
+      "claude-opus-4-1": 2.5,
+      "qwen3-max": 2.25
+    },
+    "reselected": true,
+    "enhanced_retry": true
+  },
+  {
+    "idx": 48,
+    "image_path": "rt/11_mark_0.92_0.34.jpg",
+    "lang": "Pick up the coke on the second layer",
+    "best_model": "gemini-3-pro-preview",
+    "best_score": 3.714,
+    "best_trajectory": [
+      {
+        "x": 0.92,
+        "y": 0.34
+      },
+      {
+        "x": 0.8,
+        "y": 0.35
+      },
+      {
+        "x": 0.67,
+        "y": 0.37
+      },
+      {
+        "x": 0.55,
+        "y": 0.39
+      },
+      {
+        "x": 0.42,
+        "y": 0.41
+      }
+    ],
+    "all_scores": {
+      "claude-opus-4-1": 3.286,
+      "claude-sonnet-4": 3.143,
+      "gemini-3-pro-preview": 3.714,
+      "gpt-5": 2.143,
+      "gpt-5-mini": 2.429,
+      "o3": 1.857,
+      "qwen3-max": 1.714
+    },
+    "reselected": true
+  },
+  {
+    "idx": 49,
+    "image_path": "droid_more/1.png",
+    "lang": "put the orange into the microwave",
+    "best_model": "gpt-5",
+    "best_score": 3.2,
+    "best_trajectory": [
+      {
+        "x": 0.66,
+        "y": 0.36
+      },
+      {
+        "x": 0.66,
+        "y": 0.25
+      },
+      {
+        "x": 0.45,
+        "y": 0.25
+      },
+      {
+        "x": 0.43,
+        "y": 0.6
+      },
+      {
+        "x": 0.4,
+        "y": 0.68
+      },
+      {
+        "x": 0.41,
+        "y": 0.4
+      },
+      {
+        "x": 0.52,
+        "y": 0.43
+      },
+      {
+        "x": 0.44,
+        "y": 0.41
+      },
+      {
+        "x": 0.36,
+        "y": 0.4
+      },
+      {
+        "x": 0.34,
+        "y": 0.48
+      },
+      {
+        "x": 0.56,
+        "y": 0.28
+      }
+    ],
+    "all_scores": {
+      "gemini-3-pro-preview": 2.4,
+      "gpt-5": 3.2,
+      "gpt-5-mini": 3.0,
+      "o3": 2.6,
+      "qwen3-max": 1.75
+    },
+    "reselected": true,
+    "enhanced_retry": true
+  },
+  {
+    "idx": 50,
+    "image_path": "droid_more/1.png",
+    "lang": "pick up the orange",
+    "best_model": "gpt-5-mini",
+    "best_score": 3.0,
+    "best_trajectory": [
+      {
+        "x": 0.58,
+        "y": 0.18
+      },
+      {
+        "x": 0.45,
+        "y": 0.35
+      },
+      {
+        "x": 0.33,
+        "y": 0.4
+      },
+      {
+        "x": 0.33,
+        "y": 0.55
+      },
+      {
+        "x": 0.33,
+        "y": 0.62
+      },
+      {
+        "x": 0.33,
+        "y": 0.35
+      },
+      {
+        "x": 0.5,
+        "y": 0.28
+      }
+    ],
+    "all_scores": {
+      "gemini-3-pro-preview": 2.4,
+      "gpt-5": 2.4,
+      "gpt-5-mini": 3.0,
+      "o3": 2.6,
+      "qwen3-max": 2.25
+    },
+    "reselected": true,
+    "enhanced_retry": true
+  },
+  {
+    "idx": 51,
+    "image_path": "droid_more/1.png",
+    "lang": "pick up the orange and put it on the microwave",
+    "best_model": "gpt-5",
+    "best_score": 3.667,
+    "best_trajectory": [
+      {
+        "x": 0.66,
+        "y": 0.34
+      },
+      {
+        "x": 0.66,
+        "y": 0.25
+      },
+      {
+        "x": 0.36,
+        "y": 0.6
+      },
+      {
+        "x": 0.35,
+        "y": 0.72
+      },
+      {
+        "x": 0.35,
+        "y": 0.75
+      },
+      {
+        "x": 0.35,
+        "y": 0.3
+      },
+      {
+        "x": 0.46,
+        "y": 0.2
+      },
+      {
+        "x": 0.46,
+        "y": 0.27
+      },
+      {
+        "x": 0.5,
+        "y": 0.2
+      }
+    ],
+    "all_scores": {
+      "gemini-3-pro-preview": 3.0,
+      "gpt-5": 3.667,
+      "gpt-5-mini": 2.667,
+      "o3": 3.333,
+      "qwen3-max": 2.0
+    }
+  },
+  {
+    "idx": 52,
+    "image_path": "droid_more/1.png",
+    "lang": "pick up the orange and put it vacant space on the right of the microwave",
+    "best_model": "gpt-5-mini",
+    "best_score": 3.5,
+    "best_trajectory": [
+      {
+        "x": 0.58,
+        "y": 0.18
+      },
+      {
+        "x": 0.32,
+        "y": 0.56
+      },
+      {
+        "x": 0.32,
+        "y": 0.68
+      },
+      {
+        "x": 0.32,
+        "y": 0.45
+      },
+      {
+        "x": 0.78,
+        "y": 0.5
+      },
+      {
+        "x": 0.78,
+        "y": 0.62
+      },
+      {
+        "x": 0.78,
+        "y": 0.45
+      }
+    ],
+    "all_scores": {
+      "gemini-3-pro-preview": 3.143,
+      "gpt-5": 2.833,
+      "gpt-5-mini": 3.5,
+      "o3": 3.0,
+      "qwen3-max": 3.5
+    }
+  },
+  {
+    "idx": 53,
+    "image_path": "droid_more/2.png",
+    "lang": "pick up the lid and put it on the pot",
+    "best_model": "o3",
+    "best_score": 4.333,
+    "best_trajectory": [
+      {
+        "x": 0.25,
+        "y": 0.45
+      },
+      {
+        "x": 0.6,
+        "y": 0.71
+      },
+      {
+        "x": 0.6,
+        "y": 0.75
+      },
+      {
+        "x": 0.6,
+        "y": 0.65
+      },
+      {
+        "x": 0.53,
+        "y": 0.33
+      },
+      {
+        "x": 0.53,
+        "y": 0.38
+      },
+      {
+        "x": 0.53,
+        "y": 0.25
+      }
+    ],
+    "all_scores": {
+      "gemini-3-pro-preview": 3.429,
+      "gpt-5": 3.286,
+      "gpt-5-mini": 3.857,
+      "o3": 4.333,
+      "qwen3-max": 2.714
+    }
+  },
+  {
+    "idx": 54,
+    "image_path": "droid_more/2.png",
+    "lang": "pick up the spatula in the pot and put it on the table",
+    "best_model": "gpt-5",
+    "best_score": 3.571,
+    "best_trajectory": [
+      {
+        "x": 0.18,
+        "y": 0.44
+      },
+      {
+        "x": 0.4,
+        "y": 0.28
+      },
+      {
+        "x": 0.49,
+        "y": 0.34
+      },
+      {
+        "x": 0.49,
+        "y": 0.22
+      },
+      {
+        "x": 0.4,
+        "y": 0.6
+      },
+      {
+        "x": 0.36,
+        "y": 0.78
+      },
+      {
+        "x": 0.36,
+        "y": 0.65
+      }
+    ],
+    "all_scores": {
+      "gemini-3-pro-image-preview": 2.429,
+      "gemini-3-pro-preview": 1.714,
+      "gpt-5": 3.571,
+      "gpt-5-mini": 3.571,
+      "qwen3-max": 1.429
+    },
+    "reselected": true
+  },
+  {
+    "idx": 55,
+    "image_path": "droid_more/2.png",
+    "lang": "pick up the lid and put it far from the pot",
+    "best_model": "gpt-5-mini",
+    "best_score": 3.5,
+    "best_trajectory": [
+      {
+        "x": 0.14,
+        "y": 0.25
+      },
+      {
+        "x": 0.58,
+        "y": 0.42
+      },
+      {
+        "x": 0.58,
+        "y": 0.58
+      },
+      {
+        "x": 0.58,
+        "y": 0.34
+      },
+      {
+        "x": 0.92,
+        "y": 0.34
+      },
+      {
+        "x": 0.92,
+        "y": 0.55
+      },
+      {
+        "x": 0.8,
+        "y": 0.3
+      }
+    ],
+    "all_scores": {
+      "gemini-3-pro-preview": 3.429,
+      "gpt-5": 3.167,
+      "gpt-5-mini": 3.5,
+      "o3": 3.333,
+      "qwen3-max": 2.0
+    }
+  },
+  {
+    "idx": 56,
+    "image_path": "droid_more/3.png",
+    "lang": "close the waffle maker",
+    "best_model": "gpt-5-mini",
+    "best_score": 3.0,
+    "best_trajectory": [
+      {
+        "x": 0.82,
+        "y": 0.16
+      },
+      {
+        "x": 0.7,
+        "y": 0.28
+      },
+      {
+        "x": 0.66,
+        "y": 0.35
+      },
+      {
+        "x": 0.62,
+        "y": 0.46
+      },
+      {
+        "x": 0.6,
+        "y": 0.58
+      },
+      {
+        "x": 0.6,
+        "y": 0.66
+      }
+    ],
+    "all_scores": {
+      "claude-opus-4-1": 2.0,
+      "claude-sonnet-4": 2.333,
+      "gemini-3-pro-preview": 1.571,
+      "gpt-5": 2.833,
+      "gpt-5-mini": 3.0,
+      "o3": 2.667,
+      "qwen3-max": 2.333
+    },
+    "reselected": true
+  },
+  {
+    "idx": 57,
+    "image_path": "droid_more/3.png",
+    "lang": "pick up the food in the waffle maker and put it on table",
+    "best_model": "qwen3-max",
+    "best_score": 3.833,
+    "best_trajectory": [
+      {
+        "x": 0.5,
+        "y": 0.3
+      },
+      {
+        "x": 0.5,
+        "y": 0.58
+      },
+      {
+        "x": 0.5,
+        "y": 0.6
+      },
+      {
+        "x": 0.5,
+        "y": 0.55
+      },
+      {
+        "x": 0.6,
+        "y": 0.55
+      },
+      {
+        "x": 0.7,
+        "y": 0.55
+      },
+      {
+        "x": 0.7,
+        "y": 0.8
+      }
+    ],
+    "all_scores": {
+      "claude-sonnet-4": 3.667,
+      "gemini-3-pro-image-preview": 3.333,
+      "gemini-3-pro-preview": 3.143,
+      "gpt-5": 3.167,
+      "gpt-5-mini": 1.833,
+      "o3": 3.0,
+      "qwen3-max": 3.833,
+      "claude-opus-4-1": 3.0
+    }
+  },
+  {
+    "idx": 58,
+    "image_path": "droid_more/3.png",
+    "lang": "pick up the turkey leg and put it into the waffle maker",
+    "best_model": "gpt-5",
+    "best_score": 3.833,
+    "best_trajectory": [
+      {
+        "x": 0.85,
+        "y": 0.34
+      },
+      {
+        "x": 0.8,
+        "y": 0.72
+      },
+      {
+        "x": 0.8,
+        "y": 0.86
+      },
+      {
+        "x": 0.8,
+        "y": 0.68
+      },
+      {
+        "x": 0.66,
+        "y": 0.47
+      },
+      {
+        "x": 0.66,
+        "y": 0.56
+      },
+      {
+        "x": 0.72,
+        "y": 0.44
+      }
+    ],
+    "all_scores": {
+      "claude-sonnet-4": 2.833,
+      "gemini-3-pro-preview": 3.429,
+      "gpt-5": 3.833,
+      "gpt-5-mini": 2.667,
+      "o3": 3.167,
+      "qwen3-max": 1.5,
+      "claude-opus-4-1": 1.667
+    }
+  },
+  {
+    "idx": 59,
+    "image_path": "droid_more/3.png",
+    "lang": "pick up the toy bread and put it into the waffle maker",
+    "best_model": "gpt-5",
+    "best_score": 2.8,
+    "best_trajectory": [
+      {
+        "x": 0.86,
+        "y": 0.36
+      },
+      {
+        "x": 0.86,
+        "y": 0.28
+      },
+      {
+        "x": 0.22,
+        "y": 0.28
+      },
+      {
+        "x": 0.22,
+        "y": 0.7
+      },
+      {
+        "x": 0.22,
+        "y": 0.76
+      },
+      {
+        "x": 0.22,
+        "y": 0.3
+      },
+      {
+        "x": 0.64,
+        "y": 0.3
+      },
+      {
+        "x": 0.64,
+        "y": 0.52
+      },
+      {
+        "x": 0.64,
+        "y": 0.58
+      },
+      {
+        "x": 0.64,
+        "y": 0.45
+      }
+    ],
+    "all_scores": {
+      "claude-opus-4-1": 2.6,
+      "claude-sonnet-4": 2.2,
+      "gemini-3-pro-preview": 2.5,
+      "gpt-5": 2.8,
+      "gpt-5-mini": 2.8,
+      "o3": 2.5,
+      "qwen3-max": 2.6
+    },
+    "reselected": true
+  },
+  {
+    "idx": 60,
+    "image_path": "droid_more/4.png",
+    "lang": "pick up the green packet and put it into the bowl",
+    "best_model": "gpt-5",
+    "best_score": 5.0,
+    "best_trajectory": [
+      {
+        "x": 0.52,
+        "y": 0.18
+      },
+      {
+        "x": 0.72,
+        "y": 0.18
+      },
+      {
+        "x": 0.74,
+        "y": 0.27
+      },
+      {
+        "x": 0.74,
+        "y": 0.2
+      },
+      {
+        "x": 0.46,
+        "y": 0.2
+      },
+      {
+        "x": 0.46,
+        "y": 0.33
+      },
+      {
+        "x": 0.46,
+        "y": 0.56
+      },
+      {
+        "x": 0.46,
+        "y": 0.22
+      }
+    ],
+    "all_scores": {
+      "gemini-3-pro-preview": 2.0,
+      "gpt-5": 5.0,
+      "gpt-5-mini": 1.0,
+      "o3": 3.0,
+      "claude-sonnet-4": 4.0,
+      "claude-opus-4-1": 2.0
+    },
+    "reselected": true,
+    "enhanced_retry": true
+  },
+  {
+    "idx": 61,
+    "image_path": "droid_more/4.png",
+    "lang": "pick up the red chips bag and place it next to the bowl",
+    "best_model": "gemini-3-pro-preview",
+    "best_score": 4.714,
+    "best_trajectory": [
+      {
+        "x": 0.52,
+        "y": 0.28
+      },
+      {
+        "x": 0.63,
+        "y": 0.45
+      },
+      {
+        "x": 0.74,
+        "y": 0.61
+      },
+      {
+        "x": 0.65,
+        "y": 0.6
+      },
+      {
+        "x": 0.55,
+        "y": 0.58
+      },
+      {
+        "x": 0.42,
+        "y": 0.57
+      }
+    ],
+    "all_scores": {
+      "claude-sonnet-4": 3.667,
+      "gemini-3-pro-preview": 4.714,
+      "gpt-5": 2.833,
+      "gpt-5-mini": 2.167,
+      "qwen3-max": 2.0,
+      "claude-opus-4-1": 3.833
+    }
+  },
+  {
+    "idx": 62,
+    "image_path": "droid_more/4.png",
+    "lang": "pick up the small bottle and put it into the bowl",
+    "best_model": "gpt-5-mini",
+    "best_score": 5.0,
+    "best_trajectory": [
+      {
+        "x": 0.52,
+        "y": 0.2
+      },
+      {
+        "x": 0.37,
+        "y": 0.22
+      },
+      {
+        "x": 0.37,
+        "y": 0.33
+      },
+      {
+        "x": 0.37,
+        "y": 0.18
+      },
+      {
+        "x": 0.56,
+        "y": 0.2
+      },
+      {
+        "x": 0.56,
+        "y": 0.6
+      },
+      {
+        "x": 0.56,
+        "y": 0.2
+      }
+    ],
+    "all_scores": {
+      "gemini-3-pro-preview": 2.0,
+      "gpt-5": 1.0,
+      "gpt-5-mini": 5.0,
+      "o3": 3.0,
+      "claude-sonnet-4": 4.0,
+      "claude-opus-4-1": 1.0
+    },
+    "reselected": true,
+    "enhanced_retry": true
+  },
+  {
+    "idx": 63,
+    "image_path": "droid_more/4.png",
+    "lang": "move the bowl to the center of the table",
+    "best_model": "gpt-5",
+    "best_score": 2.833,
+    "best_trajectory": [
+      {
+        "x": 0.52,
+        "y": 0.2
+      },
+      {
+        "x": 0.44,
+        "y": 0.45
+      },
+      {
+        "x": 0.36,
+        "y": 0.55
+      },
+      {
+        "x": 0.33,
+        "y": 0.6
+      },
+      {
+        "x": 0.42,
+        "y": 0.61
+      },
+      {
+        "x": 0.48,
+        "y": 0.62
+      },
+      {
+        "x": 0.52,
+        "y": 0.62
+      }
+    ],
+    "all_scores": {
+      "claude-opus-4-1": 2.167,
+      "claude-sonnet-4": 2.5,
+      "gemini-3-pro-preview": 2.0,
+      "gpt-5": 2.833,
+      "gpt-5-mini": 2.6,
+      "o3": 2.833,
+      "qwen3-max": 1.833
+    },
+    "reselected": true
+  },
+  {
+    "idx": 64,
+    "image_path": "droid_more/4.png",
+    "lang": "pick up the green packet and place it on top of the red chips bag",
+    "best_model": "claude-opus-4-1",
+    "best_score": 3.571,
+    "best_trajectory": [
+      {
+        "x": 0.15,
+        "y": 0.4
+      },
+      {
+        "x": 0.55,
+        "y": 0.4
+      },
+      {
+        "x": 0.55,
+        "y": 0.55
+      },
+      {
+        "x": 0.55,
+        "y": 0.45
+      },
+      {
+        "x": 0.7,
+        "y": 0.45
+      },
+      {
+        "x": 0.7,
+        "y": 0.52
+      }
+    ],
+    "all_scores": {
+      "claude-opus-4-1": 3.571,
+      "claude-sonnet-4": 2.143,
+      "gemini-3-pro-preview": 1.429,
+      "gpt-5": 2.286,
+      "gpt-5-mini": 2.571,
+      "o3": 3.0,
+      "qwen3-max": 2.667
+    },
+    "reselected": true
+  },
+  {
+    "idx": 65,
+    "image_path": "droid_more/5.png",
+    "lang": "pick up the plastic cup from the stove and place it on the counter",
+    "best_model": "gpt-5",
+    "best_score": 3.667,
+    "best_trajectory": [
+      {
+        "x": 0.48,
+        "y": 0.34
+      },
+      {
+        "x": 0.5,
+        "y": 0.4
+      },
+      {
+        "x": 0.52,
+        "y": 0.48
+      },
+      {
+        "x": 0.52,
+        "y": 0.66
+      },
+      {
+        "x": 0.53,
+        "y": 0.5
+      },
+      {
+        "x": 0.7,
+        "y": 0.46
+      },
+      {
+        "x": 0.83,
+        "y": 0.49
+      },
+      {
+        "x": 0.83,
+        "y": 0.58
+      },
+      {
+        "x": 0.83,
+        "y": 0.47
+      }
+    ],
+    "all_scores": {
+      "claude-sonnet-4": 2.833,
+      "gemini-3-pro-preview": 2.833,
+      "gpt-5": 3.667,
+      "gpt-5-mini": 3.0,
+      "o3": 3.667,
+      "qwen3-max": 2.833,
+      "claude-opus-4-1": 2.667
+    }
+  },
+  {
+    "idx": 66,
+    "image_path": "droid_more/5.png",
+    "lang": "pick up the olive oil bottle and move it to the counter",
+    "best_model": "gpt-5",
+    "best_score": 3.167,
+    "best_trajectory": [
+      {
+        "x": 0.45,
+        "y": 0.33
+      },
+      {
+        "x": 0.52,
+        "y": 0.38
+      },
+      {
+        "x": 0.56,
+        "y": 0.58
+      },
+      {
+        "x": 0.56,
+        "y": 0.73
+      },
+      {
+        "x": 0.56,
+        "y": 0.78
+      },
+      {
+        "x": 0.56,
+        "y": 0.58
+      },
+      {
+        "x": 0.7,
+        "y": 0.52
+      },
+      {
+        "x": 0.82,
+        "y": 0.48
+      },
+      {
+        "x": 0.82,
+        "y": 0.52
+      },
+      {
+        "x": 0.82,
+        "y": 0.45
+      }
+    ],
+    "all_scores": {
+      "claude-opus-4-1": 2.5,
+      "claude-sonnet-4": 2.0,
+      "gemini-3-pro-preview": 3.143,
+      "gpt-5": 3.167,
+      "gpt-5-mini": 2.0,
+      "o3": 3.0,
+      "qwen3-max": 2.5
+    },
+    "reselected": true
+  },
+  {
+    "idx": 67,
+    "image_path": "droid_more/5.png",
+    "lang": "pick up the red detergent bottle and place it on the floor",
+    "best_model": "o3",
+    "best_score": 4.0,
+    "best_trajectory": [
+      {
+        "x": 0.6,
+        "y": 0.25
+      },
+      {
+        "x": 0.6,
+        "y": 0.55
+      },
+      {
+        "x": 0.6,
+        "y": 0.3
+      },
+      {
+        "x": 0.4,
+        "y": 0.3
+      },
+      {
+        "x": 0.4,
+        "y": 0.95
+      }
+    ],
+    "all_scores": {
+      "claude-sonnet-4": 2.833,
+      "gemini-3-pro-preview": 3.857,
+      "gpt-5": 3.667,
+      "gpt-5-mini": 1.667,
+      "o3": 4.0,
+      "qwen3-max": 3.333,
+      "claude-opus-4-1": 3.5
+    }
+  },
+  {
+    "idx": 68,
+    "image_path": "droid_more/5.png",
+    "lang": "close the cabinet door above the counter",
+    "best_model": "gemini-3-pro-preview",
+    "best_score": 3.429,
+    "best_trajectory": [
+      {
+        "x": 0.46,
+        "y": 0.42
+      },
+      {
+        "x": 0.48,
+        "y": 0.35
+      },
+      {
+        "x": 0.52,
+        "y": 0.26
+      },
+      {
+        "x": 0.56,
+        "y": 0.18
+      },
+      {
+        "x": 0.59,
+        "y": 0.13
+      },
+      {
+        "x": 0.55,
+        "y": 0.13
+      }
+    ],
+    "all_scores": {
+      "claude-opus-4-1": 2.5,
+      "claude-sonnet-4": 2.667,
+      "gemini-3-pro-preview": 3.429,
+      "gpt-5": 3.167,
+      "gpt-5-mini": 2.167,
+      "o3": 2.833,
+      "qwen3-max": 2.5
+    },
+    "reselected": true
+  },
+  {
+    "idx": 69,
+    "image_path": "droid_more/5.png",
+    "lang": "pick up the snack bag near the coffee machine and put it on the counter",
+    "best_model": "gpt-5-mini",
+    "best_score": 4.167,
+    "best_trajectory": [
+      {
+        "x": 0.24,
+        "y": 0.28
+      },
+      {
+        "x": 0.4,
+        "y": 0.24
+      },
+      {
+        "x": 0.61,
+        "y": 0.36
+      },
+      {
+        "x": 0.61,
+        "y": 0.46
+      },
+      {
+        "x": 0.61,
+        "y": 0.3
+      },
+      {
+        "x": 0.52,
+        "y": 0.5
+      },
+      {
+        "x": 0.52,
+        "y": 0.62
+      },
+      {
+        "x": 0.4,
+        "y": 0.65
+      }
+    ],
+    "all_scores": {
+      "claude-opus-4-1": 2.5,
+      "claude-sonnet-4": 2.833,
+      "gemini-3-pro-preview": 2.714,
+      "gpt-5": 2.333,
+      "gpt-5-mini": 4.167,
+      "o3": 2.667,
+      "qwen3-max": 1.833
+    },
+    "reselected": true
+  },
+  {
+    "idx": 70,
+    "image_path": "droid_more/6.png",
+    "lang": "turn on the faucet and let the water run",
+    "best_model": "o3",
+    "best_score": 4.333,
+    "best_trajectory": [
+      {
+        "x": 0.55,
+        "y": 0.18
+      },
+      {
+        "x": 0.53,
+        "y": 0.22
+      },
+      {
+        "x": 0.51,
+        "y": 0.27
+      },
+      {
+        "x": 0.5,
+        "y": 0.3
+      },
+      {
+        "x": 0.49,
+        "y": 0.26
+      },
+      {
+        "x": 0.48,
+        "y": 0.23
+      }
+    ],
+    "all_scores": {
+      "claude-sonnet-4": 3.667,
+      "gemini-3-pro-image-preview": 3.333,
+      "gemini-3-pro-preview": 3.429,
+      "gpt-5": 3.8,
+      "gpt-5-mini": 2.5,
+      "o3": 4.333,
+      "qwen3-max": 1.5,
+      "claude-opus-4-1": 3.5
+    }
+  },
+  {
+    "idx": 71,
+    "image_path": "droid_more/6.png",
+    "lang": "pick up the towel and hang it on the rack",
+    "best_model": "gpt-5",
+    "best_score": 3.5,
+    "best_trajectory": [
+      {
+        "x": 0.59,
+        "y": 0.2
+      },
+      {
+        "x": 0.54,
+        "y": 0.36
+      },
+      {
+        "x": 0.52,
+        "y": 0.48
+      },
+      {
+        "x": 0.52,
+        "y": 0.6
+      },
+      {
+        "x": 0.52,
+        "y": 0.42
+      },
+      {
+        "x": 0.62,
+        "y": 0.34
+      },
+      {
+        "x": 0.7,
+        "y": 0.32
+      },
+      {
+        "x": 0.7,
+        "y": 0.44
+      },
+      {
+        "x": 0.67,
+        "y": 0.44
+      },
+      {
+        "x": 0.67,
+        "y": 0.33
+      },
+      {
+        "x": 0.75,
+        "y": 0.28
+      }
+    ],
+    "all_scores": {
+      "claude-opus-4-1": 3.333,
+      "gemini-3-pro-preview": 3.143,
+      "gpt-5": 3.5,
+      "gpt-5-mini": 3.167,
+      "o3": 3.333,
+      "qwen3-max": 3.5,
+      "claude-sonnet-4": 3.333
+    },
+    "reselected": true
+  },
+  {
+    "idx": 72,
+    "image_path": "droid_more/6.png",
+    "lang": "squeeze some soap from the dispenser onto the sink",
+    "best_model": "gemini-3-pro-preview",
+    "best_score": 3.286,
+    "best_trajectory": [
+      {
+        "x": 0.62,
+        "y": 0.28
+      },
+      {
+        "x": 0.58,
+        "y": 0.3
+      },
+      {
+        "x": 0.55,
+        "y": 0.32
+      },
+      {
+        "x": 0.51,
+        "y": 0.34
+      },
+      {
+        "x": 0.48,
+        "y": 0.36
+      },
+      {
+        "x": 0.48,
+        "y": 0.4
+      },
+      {
+        "x": 0.48,
+        "y": 0.44
+      }
+    ],
+    "all_scores": {
+      "claude-opus-4-1": 2.333,
+      "claude-sonnet-4": 2.5,
+      "gemini-3-pro-image-preview": 3.0,
+      "gemini-3-pro-preview": 3.286,
+      "gpt-5": 2.667,
+      "gpt-5-mini": 2.333,
+      "o3": 3.0,
+      "qwen3-max": 1.333
+    },
+    "reselected": true
+  },
+  {
+    "idx": 73,
+    "image_path": "droid_more/6.png",
+    "lang": "open the toothpaste cap and place it back on the counter",
+    "best_model": "gpt-5",
+    "best_score": 3.5,
+    "best_trajectory": [
+      {
+        "x": 0.66,
+        "y": 0.12
+      },
+      {
+        "x": 0.62,
+        "y": 0.28
+      },
+      {
+        "x": 0.58,
+        "y": 0.44
+      },
+      {
+        "x": 0.56,
+        "y": 0.52
+      },
+      {
+        "x": 0.56,
+        "y": 0.55
+      },
+      {
+        "x": 0.575,
+        "y": 0.55
+      },
+      {
+        "x": 0.571,
+        "y": 0.539
+      },
+      {
+        "x": 0.56,
+        "y": 0.535
+      },
+      {
+        "x": 0.549,
+        "y": 0.539
+      },
+      {
+        "x": 0.545,
+        "y": 0.55
+      },
+      {
+        "x": 0.549,
+        "y": 0.561
+      },
+      {
+        "x": 0.56,
+        "y": 0.565
+      },
+      {
+        "x": 0.571,
+        "y": 0.561
+      },
+      {
+        "x": 0.56,
+        "y": 0.55
+      },
+      {
+        "x": 0.56,
+        "y": 0.52
+      },
+      {
+        "x": 0.7,
+        "y": 0.57
+      },
+      {
+        "x": 0.8,
+        "y": 0.6
+      },
+      {
+        "x": 0.8,
+        "y": 0.64
+      }
+    ],
+    "all_scores": {
+      "claude-opus-4-1": 3.333,
+      "gemini-3-pro-preview": 1.714,
+      "gpt-5": 3.5,
+      "gpt-5-mini": 2.6,
+      "o3": 1.5,
+      "qwen3-max": 2.333,
+      "claude-sonnet-4": 1.833
+    },
+    "reselected": true
+  },
+  {
+    "idx": 74,
+    "image_path": "droid_more/6.png",
+    "lang": "wipe the counter surface with the towel to clean it",
+    "best_model": "gpt-5",
+    "best_score": 4.8,
+    "best_trajectory": [
+      {
+        "x": 0.61,
+        "y": 0.19
+      },
+      {
+        "x": 0.56,
+        "y": 0.3
+      },
+      {
+        "x": 0.5,
+        "y": 0.44
+      },
+      {
+        "x": 0.49,
+        "y": 0.53
+      },
+      {
+        "x": 0.2,
+        "y": 0.6
+      },
+      {
+        "x": 0.2,
+        "y": 0.52
+      },
+      {
+        "x": 0.66,
+        "y": 0.52
+      },
+      {
+        "x": 0.66,
+        "y": 0.6
+      },
+      {
+        "x": 0.15,
+        "y": 0.6
+      },
+      {
+        "x": 0.15,
+        "y": 0.55
+      },
+      {
+        "x": 0.65,
+        "y": 0.55
+      },
+      {
+        "x": 0.65,
+        "y": 0.65
+      },
+      {
+        "x": 0.18,
+        "y": 0.65
+      },
+      {
+        "x": 0.18,
+        "y": 0.58
+      },
+      {
+        "x": 0.63,
+        "y": 0.58
+      },
+      {
+        "x": 0.58,
+        "y": 0.64
+      },
+      {
+        "x": 0.5,
+        "y": 0.67
+      },
+      {
+        "x": 0.42,
+        "y": 0.64
+      },
+      {
+        "x": 0.37,
+        "y": 0.58
+      },
+      {
+        "x": 0.62,
+        "y": 0.57
+      },
+      {
+        "x": 0.62,
+        "y": 0.42
+      }
+    ],
+    "all_scores": {
+      "claude-sonnet-4": 3.333,
+      "gemini-3-pro-preview": 3.143,
+      "gpt-5": 4.8,
+      "gpt-5-mini": 2.833,
+      "o3": 3.833,
+      "qwen3-max": 3.5,
+      "claude-opus-4-1": 4.5
+    }
+  },
+  {
+    "idx": 75,
+    "image_path": "droid_more/7.png",
+    "lang": "pick up the remote control and place it inside the open drawer",
+    "best_model": "gpt-5",
+    "best_score": 3.167,
+    "best_trajectory": [
+      {
+        "x": 0.82,
+        "y": 0.72
+      },
+      {
+        "x": 0.78,
+        "y": 0.58
+      },
+      {
+        "x": 0.6,
+        "y": 0.5
+      },
+      {
+        "x": 0.56,
+        "y": 0.5
+      },
+      {
+        "x": 0.56,
+        "y": 0.54
+      },
+      {
+        "x": 0.56,
+        "y": 0.46
+      },
+      {
+        "x": 0.68,
+        "y": 0.5
+      },
+      {
+        "x": 0.66,
+        "y": 0.56
+      },
+      {
+        "x": 0.66,
+        "y": 0.64
+      },
+      {
+        "x": 0.66,
+        "y": 0.56
+      },
+      {
+        "x": 0.8,
+        "y": 0.58
+      }
+    ],
+    "all_scores": {
+      "claude-opus-4-1": 2.333,
+      "claude-sonnet-4": 1.8,
+      "gemini-3-pro-preview": 2.714,
+      "gpt-5": 3.167,
+      "gpt-5-mini": 3.167,
+      "qwen3-max": 2.833
+    },
+    "reselected": true
+  },
+  {
+    "idx": 76,
+    "image_path": "droid_more/7.png",
+    "lang": "close the open drawer under the desk",
+    "best_model": "gpt-5",
+    "best_score": 3.5,
+    "best_trajectory": [
+      {
+        "x": 0.86,
+        "y": 0.7
+      },
+      {
+        "x": 0.75,
+        "y": 0.62
+      },
+      {
+        "x": 0.68,
+        "y": 0.58
+      },
+      {
+        "x": 0.6,
+        "y": 0.55
+      },
+      {
+        "x": 0.54,
+        "y": 0.53
+      },
+      {
+        "x": 0.5,
+        "y": 0.52
+      }
+    ],
+    "all_scores": {
+      "claude-opus-4-1": 2.667,
+      "gemini-3-pro-preview": 3.143,
+      "gpt-5": 3.5,
+      "gpt-5-mini": 2.2,
+      "o3": 2.0,
+      "qwen3-max": 2.167,
+      "claude-sonnet-4": 1.667
+    },
+    "reselected": true
+  },
+  {
+    "idx": 77,
+    "image_path": "droid_more/7.png",
+    "lang": "pick up the notebook from the desk and put it on the shelf",
+    "best_model": "gpt-5",
+    "best_score": 3.667,
+    "best_trajectory": [
+      {
+        "x": 0.7,
+        "y": 0.79
+      },
+      {
+        "x": 0.66,
+        "y": 0.62
+      },
+      {
+        "x": 0.61,
+        "y": 0.44
+      },
+      {
+        "x": 0.57,
+        "y": 0.3
+      },
+      {
+        "x": 0.6,
+        "y": 0.23
+      },
+      {
+        "x": 0.56,
+        "y": 0.18
+      },
+      {
+        "x": 0.45,
+        "y": 0.16
+      },
+      {
+        "x": 0.33,
+        "y": 0.14
+      },
+      {
+        "x": 0.22,
+        "y": 0.11
+      },
+      {
+        "x": 0.18,
+        "y": 0.1
+      },
+      {
+        "x": 0.26,
+        "y": 0.15
+      }
+    ],
+    "all_scores": {
+      "claude-opus-4-1": 3.0,
+      "claude-sonnet-4": 2.5,
+      "gemini-3-pro-preview": 3.286,
+      "gpt-5": 3.667,
+      "gpt-5-mini": 2.667,
+      "o3": 2.667,
+      "qwen3-max": 1.833
+    },
+    "reselected": true
+  },
+  {
+    "idx": 78,
+    "image_path": "droid_more/7.png",
+    "lang": "push the chair closer to the desk",
+    "best_model": "gemini-3-pro-preview",
+    "best_score": 2.857,
+    "best_trajectory": [
+      {
+        "x": 0.68,
+        "y": 0.56
+      },
+      {
+        "x": 0.62,
+        "y": 0.75
+      },
+      {
+        "x": 0.5,
+        "y": 0.92
+      },
+      {
+        "x": 0.42,
+        "y": 0.82
+      },
+      {
+        "x": 0.35,
+        "y": 0.72
+      }
+    ],
+    "all_scores": {
+      "claude-opus-4-1": 1.333,
+      "claude-sonnet-4": 1.333,
+      "gemini-3-pro-preview": 2.857,
+      "gpt-5": 2.667,
+      "gpt-5-mini": 1.833,
+      "o3": 1.667,
+      "qwen3-max": 1.167
+    },
+    "reselected": true
+  },
+  {
+    "idx": 79,
+    "image_path": "droid_more/7.png",
+    "lang": "rotate the painting on the floor and place it upright against the wall",
+    "best_model": "claude-opus-4-1",
+    "best_score": 3.167,
+    "best_trajectory": [
+      {
+        "x": 0.3,
+        "y": 0.4
+      },
+      {
+        "x": 0.35,
+        "y": 0.5
+      },
+      {
+        "x": 0.5,
+        "y": 0.65
+      },
+      {
+        "x": 0.65,
+        "y": 0.8
+      },
+      {
+        "x": 0.7,
+        "y": 0.85
+      },
+      {
+        "x": 0.7,
+        "y": 0.75
+      },
+      {
+        "x": 0.7,
+        "y": 0.65
+      },
+      {
+        "x": 0.7,
+        "y": 0.6
+      }
+    ],
+    "all_scores": {
+      "claude-opus-4-1": 3.167,
+      "claude-sonnet-4": 1.5,
+      "gemini-3-pro-image-preview": 2.667,
+      "gemini-3-pro-preview": 3.0,
+      "gpt-5": 2.333,
+      "gpt-5-mini": 2.667,
+      "o3": 2.0,
+      "qwen3-max": 2.5
+    },
+    "reselected": true
+  },
+  {
+    "idx": 80,
+    "image_path": "droid_more/8.png",
+    "lang": "open the refrigerator door fully",
+    "best_model": "o3",
+    "best_score": 3.333,
+    "best_trajectory": [
+      {
+        "x": 0.56,
+        "y": 0.39
+      },
+      {
+        "x": 0.5,
+        "y": 0.38
+      },
+      {
+        "x": 0.44,
+        "y": 0.38
+      },
+      {
+        "x": 0.37,
+        "y": 0.37
+      },
+      {
+        "x": 0.3,
+        "y": 0.37
+      },
+      {
+        "x": 0.22,
+        "y": 0.38
+      }
+    ],
+    "all_scores": {
+      "gemini-3-pro-preview": 2.571,
+      "gpt-5": 2.833,
+      "gpt-5-mini": 2.833,
+      "o3": 3.333,
+      "qwen3-max": 1.667
+    }
+  },
+  {
+    "idx": 81,
+    "image_path": "droid_more/8.png",
+    "lang": "pick up the bottle from the fridge door shelf and place it on the counter",
+    "best_model": "o3",
+    "best_score": 4.167,
+    "best_trajectory": [
+      {
+        "x": 0.54,
+        "y": 0.46
+      },
+      {
+        "x": 0.6,
+        "y": 0.65
+      },
+      {
+        "x": 0.62,
+        "y": 0.8
+      },
+      {
+        "x": 0.5,
+        "y": 0.6
+      },
+      {
+        "x": 0.4,
+        "y": 0.5
+      },
+      {
+        "x": 0.3,
+        "y": 0.5
+      },
+      {
+        "x": 0.25,
+        "y": 0.6
+      }
+    ],
+    "all_scores": {
+      "gemini-3-pro-preview": 4.0,
+      "gpt-5": 3.6,
+      "gpt-5-mini": 2.167,
+      "o3": 4.167,
+      "qwen3-max": 1.333
+    }
+  },
+  {
+    "idx": 82,
+    "image_path": "droid_more/8.png",
+    "lang": "take out the carton of eggs and put it on the counter",
+    "best_model": "gemini-3-pro-preview",
+    "best_score": 4.0,
+    "best_trajectory": [
+      {
+        "x": 0.59,
+        "y": 0.53
+      },
+      {
+        "x": 0.6,
+        "y": 0.61
+      },
+      {
+        "x": 0.61,
+        "y": 0.69
+      },
+      {
+        "x": 0.55,
+        "y": 0.65
+      },
+      {
+        "x": 0.46,
+        "y": 0.6
+      },
+      {
+        "x": 0.38,
+        "y": 0.55
+      }
+    ],
+    "all_scores": {
+      "gemini-3-pro-preview": 4.0,
+      "gpt-5": 3.2,
+      "gpt-5-mini": 2.333,
+      "o3": 3.5,
+      "qwen3-max": 1.833
+    }
+  },
+  {
+    "idx": 83,
+    "image_path": "droid_more/8.png",
+    "lang": "close the refrigerator door",
+    "best_model": "qwen3-max",
+    "best_score": 3.5,
+    "best_trajectory": [
+      {
+        "x": 0.75,
+        "y": 0.5
+      },
+      {
+        "x": 0.73,
+        "y": 0.51
+      },
+      {
+        "x": 0.68,
+        "y": 0.52
+      },
+      {
+        "x": 0.62,
+        "y": 0.53
+      },
+      {
+        "x": 0.56,
+        "y": 0.54
+      },
+      {
+        "x": 0.52,
+        "y": 0.54
+      }
+    ],
+    "all_scores": {
+      "gemini-3-pro-preview": 2.286,
+      "gpt-5": 2.0,
+      "gpt-5-mini": 1.833,
+      "o3": 2.667,
+      "qwen3-max": 3.5
+    },
+    "reselected": true
+  },
+  {
+    "idx": 84,
+    "image_path": "droid_more/8.png",
+    "lang": "adjust the items on the fridge shelf to make more space",
+    "best_model": "gpt-5-mini",
+    "best_score": 4.0,
+    "best_trajectory": [
+      {
+        "x": 0.58,
+        "y": 0.45
+      },
+      {
+        "x": 0.65,
+        "y": 0.46
+      },
+      {
+        "x": 0.66,
+        "y": 0.49
+      },
+      {
+        "x": 0.8,
+        "y": 0.44
+      },
+      {
+        "x": 0.88,
+        "y": 0.42
+      },
+      {
+        "x": 0.6,
+        "y": 0.4
+      },
+      {
+        "x": 0.45,
+        "y": 0.55
+      }
+    ],
+    "all_scores": {
+      "gemini-3-pro-image-preview": 1.667,
+      "gemini-3-pro-preview": 3.143,
+      "gpt-5": 3.0,
+      "gpt-5-mini": 4.0,
+      "qwen3-max": 3.667
+    }
+  },
+  {
+    "idx": 85,
+    "image_path": "droid_more/9.png",
+    "lang": "pick up the milk bottle and pour it into the pan",
+    "best_model": "o3",
+    "best_score": 4.0,
+    "best_trajectory": [
+      {
+        "x": 0.5,
+        "y": 0.29
+      },
+      {
+        "x": 0.8,
+        "y": 0.4
+      },
+      {
+        "x": 0.8,
+        "y": 0.65
+      },
+      {
+        "x": 0.8,
+        "y": 0.45
+      },
+      {
+        "x": 0.65,
+        "y": 0.45
+      },
+      {
+        "x": 0.6,
+        "y": 0.55
+      },
+      {
+        "x": 0.6,
+        "y": 0.6
+      }
+    ],
+    "all_scores": {
+      "gemini-3-pro-preview": 3.857,
+      "gpt-5": 1.833,
+      "gpt-5-mini": 2.5,
+      "o3": 4.0,
+      "qwen3-max": 1.167
+    }
+  },
+  {
+    "idx": 86,
+    "image_path": "droid_more/9.png",
+    "lang": "pick up the yellow measuring cup and place it inside the orange bowl",
+    "best_model": "o3",
+    "best_score": 4.667,
+    "best_trajectory": [
+      {
+        "x": 0.5,
+        "y": 0.29
+      },
+      {
+        "x": 0.6,
+        "y": 0.29
+      },
+      {
+        "x": 0.6,
+        "y": 0.45
+      },
+      {
+        "x": 0.66,
+        "y": 0.45
+      },
+      {
+        "x": 0.66,
+        "y": 0.55
+      },
+      {
+        "x": 0.66,
+        "y": 0.4
+      },
+      {
+        "x": 0.3,
+        "y": 0.4
+      },
+      {
+        "x": 0.13,
+        "y": 0.45
+      },
+      {
+        "x": 0.13,
+        "y": 0.79
+      }
+    ],
+    "all_scores": {
+      "gemini-3-pro-preview": 4.143,
+      "gpt-5": 3.167,
+      "gpt-5-mini": 2.667,
+      "o3": 4.667,
+      "qwen3-max": 1.167
+    }
+  },
+  {
+    "idx": 87,
+    "image_path": "droid_more/9.png",
+    "lang": "move the RTX graphics card box to the side of the table",
+    "best_model": "o3",
+    "best_score": 4.833,
+    "best_trajectory": [
+      {
+        "x": 0.5,
+        "y": 0.25
+      },
+      {
+        "x": 0.33,
+        "y": 0.55
+      },
+      {
+        "x": 0.33,
+        "y": 0.65
+      },
+      {
+        "x": 0.33,
+        "y": 0.55
+      },
+      {
+        "x": 0.8,
+        "y": 0.55
+      },
+      {
+        "x": 0.8,
+        "y": 0.65
+      },
+      {
+        "x": 0.8,
+        "y": 0.4
+      }
+    ],
+    "all_scores": {
+      "gemini-3-pro-preview": 3.667,
+      "gpt-5": 3.0,
+      "gpt-5-mini": 3.5,
+      "o3": 4.833,
+      "qwen3-max": 2.5
+    }
+  },
+  {
+    "idx": 88,
+    "image_path": "droid_more/9.png",
+    "lang": "pick up the red Cheez-It box and place it next to the other snack box",
+    "best_model": "gpt-5",
+    "best_score": 4.0,
+    "best_trajectory": [
+      {
+        "x": 0.52,
+        "y": 0.22
+      },
+      {
+        "x": 0.84,
+        "y": 0.4
+      },
+      {
+        "x": 0.81,
+        "y": 0.56
+      },
+      {
+        "x": 0.81,
+        "y": 0.45
+      },
+      {
+        "x": 0.6,
+        "y": 0.35
+      },
+      {
+        "x": 0.4,
+        "y": 0.33
+      },
+      {
+        "x": 0.22,
+        "y": 0.4
+      },
+      {
+        "x": 0.2,
+        "y": 0.56
+      },
+      {
+        "x": 0.2,
+        "y": 0.4
+      },
+      {
+        "x": 0.45,
+        "y": 0.3
+      }
+    ],
+    "all_scores": {
+      "gemini-3-pro-preview": 2.714,
+      "gpt-5": 4.0,
+      "gpt-5-mini": 3.143,
+      "o3": 3.0,
+      "qwen3-max": 1.714
+    }
+  },
+  {
+    "idx": 89,
+    "image_path": "droid_more/9.png",
+    "lang": "pick up the Pringles can and put it inside the orange bowl",
+    "best_model": "gemini-3-pro-preview",
+    "best_score": 4.429,
+    "best_trajectory": [
+      {
+        "x": 0.53,
+        "y": 0.25
+      },
+      {
+        "x": 0.54,
+        "y": 0.38
+      },
+      {
+        "x": 0.56,
+        "y": 0.52
+      },
+      {
+        "x": 0.45,
+        "y": 0.62
+      },
+      {
+        "x": 0.3,
+        "y": 0.75
+      },
+      {
+        "x": 0.11,
+        "y": 0.86
+      }
+    ],
+    "all_scores": {
+      "gemini-3-pro-preview": 4.429,
+      "gpt-5": 3.143,
+      "gpt-5-mini": 2.571,
+      "o3": 2.833,
+      "qwen3-max": 1.714
+    }
+  },
+  {
+    "idx": 90,
+    "image_path": "droid_more/9.png",
+    "lang": "pick up the spoon from the yellow measuring cup and place it in the pan",
+    "best_model": "gemini-3-pro-preview",
+    "best_score": 4.286,
+    "best_trajectory": [
+      {
+        "x": 0.53,
+        "y": 0.25
+      },
+      {
+        "x": 0.59,
+        "y": 0.38
+      },
+      {
+        "x": 0.65,
+        "y": 0.52
+      },
+      {
+        "x": 0.65,
+        "y": 0.45
+      },
+      {
+        "x": 0.64,
+        "y": 0.56
+      },
+      {
+        "x": 0.63,
+        "y": 0.68
+      }
+    ],
+    "all_scores": {
+      "gemini-3-pro-preview": 4.286,
+      "gpt-5": 3.833,
+      "gpt-5-mini": 2.667,
+      "o3": 3.333,
+      "qwen3-max": 1.167
+    }
+  },
+  {
+    "idx": 91,
+    "image_path": "droid_more/9.png",
+    "lang": "move the orange bowl closer to the milk bottle",
+    "best_model": "gemini-3-pro-preview",
+    "best_score": 3.714,
+    "best_trajectory": [
+      {
+        "x": 0.53,
+        "y": 0.35
+      },
+      {
+        "x": 0.34,
+        "y": 0.6
+      },
+      {
+        "x": 0.15,
+        "y": 0.85
+      },
+      {
+        "x": 0.42,
+        "y": 0.8
+      },
+      {
+        "x": 0.7,
+        "y": 0.75
+      }
+    ],
+    "all_scores": {
+      "gemini-3-pro-preview": 3.714,
+      "gpt-5": 3.0,
+      "gpt-5-mini": 2.429,
+      "qwen3-max": 1.714
+    }
+  },
+  {
+    "idx": 92,
+    "image_path": "droid_more/9.png",
+    "lang": "pick up the Pringles can and place it on top of the RTX box",
+    "best_model": "gemini-3-pro-preview",
+    "best_score": 4.143,
+    "best_trajectory": [
+      {
+        "x": 0.53,
+        "y": 0.24
+      },
+      {
+        "x": 0.56,
+        "y": 0.38
+      },
+      {
+        "x": 0.56,
+        "y": 0.53
+      },
+      {
+        "x": 0.56,
+        "y": 0.35
+      },
+      {
+        "x": 0.47,
+        "y": 0.45
+      },
+      {
+        "x": 0.38,
+        "y": 0.55
+      },
+      {
+        "x": 0.38,
+        "y": 0.65
+      }
+    ],
+    "all_scores": {
+      "gemini-3-pro-preview": 4.143,
+      "gpt-5": 3.167,
+      "gpt-5-mini": 2.0,
+      "o3": 2.5,
+      "qwen3-max": 1.667
+    },
+    "reselected": true
+  },
+  {
+    "idx": 93,
+    "image_path": "droid_more/9.png",
+    "lang": "pick up the milk bottle and put it inside the orange bowl",
+    "best_model": "gemini-3-pro-preview",
+    "best_score": 4.429,
+    "best_trajectory": [
+      {
+        "x": 0.53,
+        "y": 0.15
+      },
+      {
+        "x": 0.65,
+        "y": 0.4
+      },
+      {
+        "x": 0.8,
+        "y": 0.68
+      },
+      {
+        "x": 0.8,
+        "y": 0.45
+      },
+      {
+        "x": 0.5,
+        "y": 0.4
+      },
+      {
+        "x": 0.2,
+        "y": 0.6
+      },
+      {
+        "x": 0.12,
+        "y": 0.82
+      }
+    ],
+    "all_scores": {
+      "gemini-3-pro-preview": 4.429,
+      "gpt-5": 3.833,
+      "gpt-5-mini": 3.5,
+      "o3": 2.167,
+      "qwen3-max": 1.167
+    }
+  },
+  {
+    "idx": 94,
+    "image_path": "droid_more/9.png",
+    "lang": "close the lid of the Pringles can and return it to its original position",
+    "best_model": "gpt-5",
+    "best_score": 3.167,
+    "best_trajectory": [
+      {
+        "x": 0.5,
+        "y": 0.28
+      },
+      {
+        "x": 0.5,
+        "y": 0.35
+      },
+      {
+        "x": 0.56,
+        "y": 0.4
+      },
+      {
+        "x": 0.58,
+        "y": 0.49
+      },
+      {
+        "x": 0.58,
+        "y": 0.52
+      },
+      {
+        "x": 0.58,
+        "y": 0.45
+      },
+      {
+        "x": 0.55,
+        "y": 0.42
+      },
+      {
+        "x": 0.53,
+        "y": 0.38
+      },
+      {
+        "x": 0.53,
+        "y": 0.41
+      },
+      {
+        "x": 0.53,
+        "y": 0.43
+      },
+      {
+        "x": 0.53,
+        "y": 0.36
+      },
+      {
+        "x": 0.5,
+        "y": 0.3
+      }
+    ],
+    "all_scores": {
+      "gemini-3-pro-preview": 2.286,
+      "gpt-5": 3.167,
+      "gpt-5-mini": 2.333,
+      "o3": 2.167,
+      "qwen3-max": 3.0
+    },
+    "reselected": true
+  },
+  {
+    "idx": 95,
+    "image_path": "droid_more/10.png",
+    "lang": "pick up the toy airplane and place it inside the open cabinet",
+    "best_model": "gemini-3-pro-preview",
+    "best_score": 3.857,
+    "best_trajectory": [
+      {
+        "x": 0.65,
+        "y": 0.75
+      },
+      {
+        "x": 0.72,
+        "y": 0.55
+      },
+      {
+        "x": 0.78,
+        "y": 0.35
+      },
+      {
+        "x": 0.82,
+        "y": 0.22
+      },
+      {
+        "x": 0.75,
+        "y": 0.35
+      },
+      {
+        "x": 0.65,
+        "y": 0.5
+      },
+      {
+        "x": 0.55,
+        "y": 0.6
+      }
+    ],
+    "all_scores": {
+      "gemini-3-pro-preview": 3.857,
+      "gpt-5": 3.167,
+      "gpt-5-mini": 3.0,
+      "o3": 2.833,
+      "qwen3-max": 1.0
+    }
+  },
+  {
+    "idx": 96,
+    "image_path": "droid_more/10.png",
+    "lang": "close the cabinet door under the counter",
+    "best_model": "gpt-5-mini",
+    "best_score": 2.667,
+    "best_trajectory": [
+      {
+        "x": 0.83,
+        "y": 0.74
+      },
+      {
+        "x": 0.65,
+        "y": 0.66
+      },
+      {
+        "x": 0.56,
+        "y": 0.63
+      },
+      {
+        "x": 0.48,
+        "y": 0.63
+      },
+      {
+        "x": 0.4,
+        "y": 0.63
+      },
+      {
+        "x": 0.36,
+        "y": 0.6
+      }
+    ],
+    "all_scores": {
+      "gemini-3-pro-preview": 2.143,
+      "gpt-5": 1.667,
+      "gpt-5-mini": 2.667,
+      "o3": 2.333,
+      "qwen3-max": 2.5
+    },
+    "reselected": true
+  },
+  {
+    "idx": 97,
+    "image_path": "droid_more/10.png",
+    "lang": "pick up the paper cup and place it on the stove",
+    "best_model": "gpt-5-mini",
+    "best_score": 3.429,
+    "best_trajectory": [
+      {
+        "x": 0.84,
+        "y": 0.72
+      },
+      {
+        "x": 0.62,
+        "y": 0.45
+      },
+      {
+        "x": 0.52,
+        "y": 0.22
+      },
+      {
+        "x": 0.5,
+        "y": 0.2
+      },
+      {
+        "x": 0.58,
+        "y": 0.32
+      },
+      {
+        "x": 0.28,
+        "y": 0.22
+      },
+      {
+        "x": 0.28,
+        "y": 0.26
+      },
+      {
+        "x": 0.35,
+        "y": 0.33
+      }
+    ],
+    "all_scores": {
+      "gemini-3-pro-preview": 3.286,
+      "gpt-5": 3.143,
+      "gpt-5-mini": 3.429,
+      "qwen3-max": 1.429
+    },
+    "reselected": true
+  },
+  {
+    "idx": 98,
+    "image_path": "droid_more/10.png",
+    "lang": "move the green canister closer to the Pringles can",
+    "best_model": "o3",
+    "best_score": 3.167,
+    "best_trajectory": [
+      {
+        "x": 0.56,
+        "y": 0.75
+      },
+      {
+        "x": 0.56,
+        "y": 0.5
+      },
+      {
+        "x": 0.56,
+        "y": 0.3
+      },
+      {
+        "x": 0.8,
+        "y": 0.3
+      },
+      {
+        "x": 0.8,
+        "y": 0.15
+      },
+      {
+        "x": 0.8,
+        "y": 0.3
+      },
+      {
+        "x": 0.55,
+        "y": 0.25
+      },
+      {
+        "x": 0.55,
+        "y": 0.18
+      },
+      {
+        "x": 0.55,
+        "y": 0.3
+      }
+    ],
+    "all_scores": {
+      "gemini-3-pro-preview": 2.714,
+      "gpt-5": 2.833,
+      "gpt-5-mini": 2.833,
+      "o3": 3.167,
+      "qwen3-max": 1.167
+    },
+    "reselected": true
+  },
+  {
+    "idx": 99,
+    "image_path": "droid_more/10.png",
+    "lang": "pick up the black cable on the stove and put it inside the cabinet",
+    "best_model": "gemini-3-pro-preview",
+    "best_score": 3.333,
+    "best_trajectory": [
+      {
+        "x": 0.68,
+        "y": 0.76
+      },
+      {
+        "x": 0.55,
+        "y": 0.6
+      },
+      {
+        "x": 0.35,
+        "y": 0.45
+      },
+      {
+        "x": 0.17,
+        "y": 0.25
+      },
+      {
+        "x": 0.35,
+        "y": 0.45
+      },
+      {
+        "x": 0.5,
+        "y": 0.58
+      },
+      {
+        "x": 0.55,
+        "y": 0.65
+      }
+    ],
+    "all_scores": {
+      "gemini-3-pro-preview": 3.333,
+      "gpt-5": 3.0,
+      "gpt-5-mini": 2.6,
+      "o3": 2.5,
+      "qwen3-max": 1.4
+    },
+    "reselected": true
+  }
+]
